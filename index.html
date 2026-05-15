@@ -3,165 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Extensions & More</title>
+    <title>Extensions & More Doetinchem | Dé specialist in hair extensions</title>
+    <meta name="description" content="Droom je van voller en langer haar? Extensions & More creëert natuurlijk volume en lengte met professioneel geplaatste extensions. Salon in Westendorp.">
 
-<script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/tailwind-config.js"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-
-<style>
-    html, body {
-        max-width: 100%;
-        overflow-x: hidden;
-        position: relative;
-        margin: 0;
-        padding: 0;
-        background-color: #ffffff;
-    }
-
-    .taupe-gradient { 
-        background: linear-gradient(135deg, #504a4a 0%, #bfb5b3 50%, #e5e4df 100%); 
-    }
-
-    @keyframes scrollPulse {
-        0%   { opacity: 0; transform: translateY(-5px); }
-        50%  { opacity: 1; }
-        100% { opacity: 0; transform: translateY(5px); }
-    }
-    .scroll-pulse { animation: scrollPulse 3s ease-in-out infinite; }
-
-    .nav-link { transition: all 0.4s ease; }
-    .nav-link:hover { color: #000000; } 
-
-    @media (max-width: 767px) {
-        #nav-menu.open { display: flex !important; }
-    }
-
-    .scrollbar-hide::-webkit-scrollbar { display: none; }
-    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
-
-
-/* De animatie die de container verschuift */
-@keyframes marquee {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-}
-
-.marquee-container {
-    display: flex;
-    width: max-content;
-    animation: marquee 30s linear infinite;
-}
-
-/* De wrapper die de overloop verbergt en de zij-schaduwen bevat */
-.marquee-wrapper {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
-}
-
-.marquee-wrapper:hover .marquee-container {
-    animation-play-state: paused;
-}
-
-/* De schaduw/fade aan de zijkanten */
-.marquee-wrapper::before,
-.marquee-wrapper::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    width: 15%; /* Gebruik percentage voor betere responsive werking */
-    height: 100%;
-    z-index: 2;
-    pointer-events: none;
-}
-
-.marquee-wrapper::before {
-    left: 0;
-    background: linear-gradient(to right, #000000, transparent);
-}
-
-.marquee-wrapper::after {
-    right: 0;
-    background: linear-gradient(to left, #000000, transparent);
-}
-</style>
+    <link rel="stylesheet" href="js/site-foundation.css">
 </head>
 
-<body class="text-rich-black font-sans font-light antialiased">
+<body class="text-rich-black font-sans font-light antialiased grain">
+
+    <div id="scroll-progress"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
 
     <div data-include="layout/nav.html"></div>
 
-    <div data-include="sections/hero.html"></div>
-    <div data-include="sections/intro.html"></div>
-    <div data-include="sections/diensten.html"></div>
-    <div data-include="sections/merken.html"></div>
-    <div data-include="sections/voor_na.html"></div> 
-    <div data-include="sections/salon.html"></div>
-    <div data-include="sections/reviews.html"></div>
-    <div data-include="sections/afspraak.html"></div>
-    <div data-include="sections/faq.html"></div>
-    <div data-include="sections/footer.html"></div>
+    <main>
+        <div data-include="sections/hero.html"></div>
+        <div data-include="sections/intro.html"></div>
+        <div data-include="sections/diensten.html"></div>
+        <div data-include="sections/merken.html"></div>
+        <div data-include="sections/voor_na.html"></div>
+        <div data-include="sections/reviews.html"></div>
+        <div data-include="sections/afspraak.html"></div>
+        <div data-include="sections/faq.html"></div>
+        <div data-include="sections/footer.html"></div>
+    </main>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    
-    <script>
-        async function loadIncludes() {
-            const slots = document.querySelectorAll('[data-include]');
-            await Promise.all([...slots].map(async (el) => {
-                const url = el.dataset.include;
-                try {
-                    const res = await fetch(url + '?t=' + Date.now());
-                    if (res.ok) {
-                        el.innerHTML = await res.text();
-                    }
-                } catch (e) { console.error('Fetch error:', e); }
-            }));
-        }
-
-        loadIncludes().then(() => {
-            AOS.init({ once: true, offset: 50, duration: 1000 });
-
-            new Swiper('.review-swiper', {
-                loop: true,
-                autoplay: { delay: 5000 },
-                pagination: { el: '.swiper-pagination', clickable: true },
-                spaceBetween: 40,
-                slidesPerView: 1,
-                breakpoints: {
-                    768: { slidesPerView: 2 },
-                    1024: { slidesPerView: 3 }
-                }
-            });
-
-            const hamburger = document.getElementById('hamburger');
-            const navMenu   = document.getElementById('nav-menu');
-            const bars      = hamburger ? hamburger.querySelectorAll('span') : [];
-            const currentPath = window.location.pathname.split("/").pop() || "index.html";
-
-            document.querySelectorAll('.nav-link').forEach(link => {
-                const linkPath = link.getAttribute('href');
-                if (linkPath === currentPath) {
-                    link.classList.remove('text-taupe-dark');
-                    link.classList.add('text-rich-black', 'font-medium', 'border-b', 'border-rich-black/30', 'pb-1');
-                }
-            });
-
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', () => {
-                    const open = navMenu.classList.toggle('open');
-                    bars[0].style.transform = open ? 'rotate(45deg) translate(5px, 5px)' : '';
-                    bars[1].style.opacity   = open ? '0' : '';
-                    bars[2].style.transform = open ? 'rotate(-45deg) translate(5px, -5px)' : '';
-                });
-            }
-        });
-    </script>
+    <script src="js/site-foundation.js"></script>
+    <script>SiteFoundation.bootstrap();</script>
 </body>
 </html>

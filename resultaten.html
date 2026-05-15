@@ -3,208 +3,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resultaten | Extensions & More</title>
-    
+    <title>Resultaten & Transformaties | Extensions & More</title>
+    <meta name="description" content="Ontdek de natuurlijke looks en transformaties van onze klanten — van subtiel volume tot lange balayages.">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/tailwind-config.js"></script>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <style>
-        @media (max-width: 767px) {
-            #nav-menu.open { display: flex !important; }
-        }
-    </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="js/site-foundation.css">
 </head>
-<body class="bg-off-white text-rich-black font-sans font-light antialiased overflow-x-hidden">
+
+<body class="text-rich-black font-sans font-light antialiased grain bg-[#f3f1ec]">
+
+    <div id="scroll-progress"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
 
     <div data-include="layout/nav.html"></div>
 
-    <header class="pt-48 pb-24 bg-rich-black text-center relative overflow-hidden">
-        <div class="absolute top-0 left-0 right-0 h-px bg-desert-taupe/20"></div>
-        <div class="w-[88%] max-w-3xl mx-auto relative z-10">
-            <span class="text-desert-taupe uppercase tracking-[0.45em] font-medium text-[0.6rem] block mb-6">Vakmanschap in Beeld</span>
-            <h1 class="text-soft-cream flex flex-col items-center leading-none mb-8" 
-                style="font-size: clamp(2.5rem, 6vw, 4.5rem);">
-                <span class="font-sans font-light uppercase tracking-[0.15em] text-[0.45em] mb-4 opacity-70">Onze</span>
-                <span class="font-display italic font-light">Resultaten</span>
-            </h1>
-            <div class="w-12 h-px bg-desert-taupe/30 mx-auto mt-5 mb-8"></div>
-            <p class="text-soft-cream/70 font-sans font-light leading-loose text-xs md:text-sm max-w-xl mx-auto">
-                Ontdek de kracht van een haar-transformatie. Van subtiele volume-verbeteringen tot adembenemende verlengingen.
-            </p>
-        </div>
-        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.03]">
-            <span class="font-display italic text-[30rem] text-desert-taupe">R</span>
-        </div>
-    </header>
+    <main>
 
-    <main class="w-[88%] max-w-6xl mx-auto py-24">
-        
-        <section class="mb-32">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
-                <div class="max-w-xl text-center md:text-left">
-                    <h2 class="text-rich-black flex flex-col items-center md:items-start leading-none mb-6" style="font-size: clamp(2rem, 4vw, 3rem);">
-                        <span class="font-sans font-light uppercase tracking-[0.2em] text-[0.4em] mb-2 opacity-70">Instagram</span>
-                        <span class="font-display italic font-light">Gallery</span>
-                    </h2>
-                    <p class="text-taupe-dark text-sm font-light leading-relaxed">
-                        Volg ons op <a href="https://www.instagram.com/extensions_more" target="_blank" class="text-rich-black font-medium border-b border-taupe-dark/30 hover:text-taupe-dark transition-colors">@extensions_more</a> 
-                        voor dagelijkse inspiratie en de nieuwste transformaties direct uit de salon.
-                    </p>
-                </div>
-                <a href="https://www.instagram.com/extensions_more" target="_blank" 
-                   class="bg-rich-black text-soft-cream px-10 py-4 uppercase tracking-[0.25em] text-[0.65rem] font-medium hover:bg-taupe-dark transition-all duration-500 shadow-xl shadow-black/5 mx-auto md:mx-0">
-                    Bekijk op Instagram
-                </a>
+        <!-- Hero header -->
+        <section class="relative pt-32 md:pt-40 pb-20 md:pb-28 overflow-hidden bg-[#e5e4df]">
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.05]" style="font-size: clamp(20rem, 50vw, 48rem);">R</span>
             </div>
-            
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-                
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="fotos/transformaties/transformatie1.png" alt="Transformatie 1" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="fotos/transformaties/transformatie2.png" alt="Transformatie 2" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="fotos/transformaties/transformatie3.png" alt="Transformatie 3" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="fotos/transformaties/transformatie4.png" alt="Transformatie 4" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
 
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="sections/before_after/na1.png" alt="Resultaat na 1" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="sections/before_after/na2.png" alt="Resultaat na 2" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="sections/before_after/na3.png" alt="Resultaat na 3" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
-                <div class="aspect-[4/5] bg-soft-cream overflow-hidden group relative border border-taupe-dark/10">
-                    <img src="sections/before_after/na4.png" alt="Resultaat na 4" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-rich-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center backdrop-blur-[2px]">
-                        <i class="fab fa-instagram text-soft-cream text-2xl"></i>
-                    </div>
-                </div>
+            <div class="w-[90%] max-w-5xl mx-auto relative z-10 text-center">
+                <h1 class="text-[#0b0b0b] font-display italic font-light leading-[0.9] mb-10 tracking-[-0.02em]"
+                    style="font-size: clamp(2.8rem, 8vw, 6.5rem);" data-aos="fade-up">
+                    <span class="block">Resultaten</span>
+                    <span class="block text-[#504a4a]">in beeld.</span>
+                </h1>
 
-
+                <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Ontdek de natuurlijke looks van onze klanten — van subtiel volume tot adembenemende lengte. Élk resultaat verteld als een eigen verhaal.
+                </p>
             </div>
         </section>
 
-        <section class="bg-[#504a4a] p-12 md:p-24 relative overflow-hidden border border-white/5 shadow-2xl">
-            <div class="absolute top-0 right-0 w-96 h-96 bg-white/5 blur-[120px] rounded-full"></div>
-            
-            <div class="relative z-10">
-                <div class="text-center mb-20">
-                    <h3 class="font-display italic text-3xl mb-6 text-[#e5e4df]">Wat onze klanten zeggen</h3>
-                    <div class="flex flex-col items-center gap-3">
-                        <div class="flex gap-1.5 text-[#bfb5b3] text-[10px]">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                        </div>
-                        <span class="text-white/70 font-sans font-bold text-[0.65rem] tracking-[0.2em] uppercase">4.8 / 5 op Google</span>
-                    </div>
-                </div>
-                
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-                    <div class="bg-white/5 p-10 border border-white/10 flex flex-col justify-between shadow-2xl backdrop-blur-sm hover:bg-white/10 transition-all duration-700">
-                        <p class="text-sm leading-loose italic text-[#e5e4df]/90 font-light mb-8">"Jennifer is een super lieve dame met passie voor haar vak. Ga altijd tevreden de deur uit bij haar en kan haar zeker aanraden als je extensions wilt 😊"</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <span class="block font-sans font-bold text-[0.65rem] uppercase tracking-widest text-white mb-1">Emma Zijlstra</span>
-                            <span class="text-[9px] text-[#bfb5b3]/60 uppercase tracking-tighter">5/5 • Google Review</span>
-                        </div>
-                    </div>
+        <!-- Gallery -->
+        <section class="relative bg-white py-20 md:py-28 overflow-hidden">
+            <div class="w-[90%] max-w-6xl mx-auto">
 
-                    <div class="bg-white/5 p-10 border border-white/10 flex flex-col justify-between shadow-2xl backdrop-blur-sm hover:bg-white/10 transition-all duration-700">
-                        <p class="text-sm leading-loose italic text-[#e5e4df]/90 font-light mb-8">"Alleen maar lof voor Jennifer. Ze heeft verstand van wat ze doet en neemt altijd de tijd voor je. Met een volle bos en helemaal gestyled de deur uit."</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <span class="block font-sans font-bold text-[0.65rem] uppercase tracking-widest text-white mb-1">N. Wentinck</span>
-                            <span class="text-[9px] text-[#bfb5b3]/60 uppercase tracking-tighter">5/5 • Google Review</span>
-                        </div>
-                    </div>
+                <!-- 6-photo grid: 2 cols mobile, 3 cols desktop -->
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5">
 
-                    <div class="bg-white/5 p-10 border border-white/10 flex flex-col justify-between shadow-2xl backdrop-blur-sm hover:bg-white/10 transition-all duration-700">
-                        <p class="text-sm leading-loose italic text-[#e5e4df]/90 font-light mb-8">"Het was weer super gezellig en top werk geleverd. Jennifer is een echte vakvrouw!"</p>
-                        <div class="border-t border-white/10 pt-6">
-                            <span class="block font-sans font-bold text-[0.65rem] uppercase tracking-widest text-white mb-1">Irma Nass</span>
-                            <span class="text-[9px] text-[#bfb5b3]/60 uppercase tracking-tighter">5/5 • Google Review</span>
+                    <a href="https://www.instagram.com/extensions_more" target="_blank" class="group relative aspect-[4/5] bg-[#e5e4df] overflow-hidden" data-aos="fade-up">
+                        <img src="fotos/transformaties/transformatie1.png" alt="Resultaat 1" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-[#0b0b0b]/0 group-hover:bg-[#0b0b0b]/30 transition-colors duration-700 flex items-center justify-center">
+                            <i class="fab fa-instagram text-[#e5e4df] text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></i>
                         </div>
-                    </div>
-                </div>
-                
-                <div class="text-center mt-16">
-                    <a href="https://www.google.com/search?q=Extensions+%26+More+Reviews" target="_blank" 
-                       class="text-[0.6rem] uppercase tracking-[0.3em] font-bold text-[#bfb5b3] hover:text-white transition-all duration-500">
-                        Bekijk alle Google Reviews <i class="fas fa-external-link-alt ml-2 text-[8px]"></i>
                     </a>
+
+                    <a href="https://www.instagram.com/extensions_more" target="_blank" class="group relative aspect-[4/5] bg-[#e5e4df] overflow-hidden" data-aos="fade-up" data-aos-delay="60">
+                        <img src="fotos/transformaties/transformatie2.png" alt="Resultaat 2" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-[#0b0b0b]/0 group-hover:bg-[#0b0b0b]/30 transition-colors duration-700 flex items-center justify-center">
+                            <i class="fab fa-instagram text-[#e5e4df] text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></i>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/extensions_more" target="_blank" class="group relative aspect-[4/5] bg-[#e5e4df] overflow-hidden" data-aos="fade-up" data-aos-delay="120">
+                        <img src="fotos/transformaties/transformatie3.png" alt="Resultaat 3" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-[#0b0b0b]/0 group-hover:bg-[#0b0b0b]/30 transition-colors duration-700 flex items-center justify-center">
+                            <i class="fab fa-instagram text-[#e5e4df] text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></i>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/extensions_more" target="_blank" class="group relative aspect-[4/5] bg-[#e5e4df] overflow-hidden" data-aos="fade-up" data-aos-delay="180">
+                        <img src="fotos/transformaties/transformatie4.png" alt="Resultaat 4" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-[#0b0b0b]/0 group-hover:bg-[#0b0b0b]/30 transition-colors duration-700 flex items-center justify-center">
+                            <i class="fab fa-instagram text-[#e5e4df] text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></i>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/extensions_more" target="_blank" class="group relative aspect-[4/5] bg-[#e5e4df] overflow-hidden" data-aos="fade-up" data-aos-delay="240">
+                        <img src="sections/before_after/na1.png" alt="Resultaat 5" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-[#0b0b0b]/0 group-hover:bg-[#0b0b0b]/30 transition-colors duration-700 flex items-center justify-center">
+                            <i class="fab fa-instagram text-[#e5e4df] text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></i>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/extensions_more" target="_blank" class="group relative aspect-[4/5] bg-[#e5e4df] overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                        <img src="sections/before_after/na2.png" alt="Resultaat 6" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-[#0b0b0b]/0 group-hover:bg-[#0b0b0b]/30 transition-colors duration-700 flex items-center justify-center">
+                            <i class="fab fa-instagram text-[#e5e4df] text-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></i>
+                        </div>
+                    </a>
+
                 </div>
+
             </div>
         </section>
 
+        <!-- See more on Instagram CTA -->
+        <section class="relative bg-[#e5e4df] py-24 md:py-36 overflow-hidden text-center">
+            <!-- Big background "@" -->
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.05]" style="font-size: clamp(20rem, 50vw, 44rem);">@</span>
+            </div>
+
+            <div class="w-[90%] max-w-3xl mx-auto relative z-10">
+
+                <p class="uppercase tracking-[0.5em] text-[10px] text-[#504a4a] mb-8" data-aos="fade-up">Nog veel meer</p>
+
+                <h2 class="font-display italic font-light text-[#0b0b0b] leading-[1] mb-10 tracking-[-0.02em]"
+                    style="font-size: clamp(2.2rem, 5.5vw, 4.5rem);" data-aos="fade-up" data-aos-delay="80">
+                    <span class="block">Dit is nog</span>
+                    <span class="block text-[#504a4a]">maar het begin.</span>
+                </h2>
+
+                <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base mb-14 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="160">
+                    Bekijk alle transformaties, voor &amp; na video's en dagelijkse inspiratie direct uit de salon op Instagram.
+                </p>
+
+                <span class="magnetic inline-block" data-aos="fade-up" data-aos-delay="240">
+                    <a href="https://www.instagram.com/extensions_more" target="_blank"
+                       class="btn-primary group bg-[#0b0b0b] text-[#e5e4df] px-12 py-5 uppercase tracking-[0.3em] text-[0.65rem] font-bold hover:text-[#0b0b0b]">
+                        <i class="fab fa-instagram text-base"></i>
+                        <span class="label">Bezoek @extensions_more</span>
+                        <i class="fas fa-arrow-right text-[9px] btn-arrow"></i>
+                    </a>
+                </span>
+
+                <p class="mt-10 text-[#504a4a]/70 text-[10px] uppercase tracking-[0.4em] italic" data-aos="fade-up" data-aos-delay="320">
+                    Dagelijks bijgewerkt
+                </p>
+            </div>
+        </section>
     </main>
 
-    <div data-include="sections/afspraak.html"></div>
     <div data-include="sections/footer.html"></div>
 
-    <script>
-        async function loadIncludes() {
-            const slots = document.querySelectorAll('[data-include]');
-            await Promise.all([...slots].map(async (el) => {
-                const url = el.dataset.include;
-                try {
-                    const res = await fetch(url + '?t=' + Date.now());
-                    if (res.ok) { el.innerHTML = await res.text(); }
-                } catch (e) { console.error('Error:', e); }
-            }));
-        }
-
-        loadIncludes().then(() => {
-            const hamburger = document.getElementById('hamburger');
-            const navMenu   = document.getElementById('nav-menu');
-            const bars      = hamburger ? hamburger.querySelectorAll('span') : [];
-            const currentPath = window.location.pathname.split("/").pop() || "index.html";
-
-            document.querySelectorAll('.nav-link').forEach(link => {
-                const linkPath = link.getAttribute('href');
-                if (linkPath === currentPath) {
-                    link.classList.remove('text-taupe-dark');
-                    link.classList.add('text-rich-black', 'font-medium', 'border-b', 'border-rich-black/30', 'pb-1');
-                }
-            });
-
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', () => {
-                    const open = navMenu.classList.toggle('open');
-                    bars[0].style.transform = open ? 'rotate(45deg) translate(5px, 5px)' : '';
-                    bars[1].style.opacity   = open ? '0' : '';
-                    bars[2].style.transform = open ? 'rotate(-45deg) translate(5px, -5px)' : '';
-                });
-            }
-        });
-    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/site-foundation.js"></script>
+    <script>SiteFoundation.bootstrap();</script>
 </body>
 </html>

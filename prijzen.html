@@ -3,150 +3,349 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prijzen | Extensions & More</title>
-    
+    <title>Prijzen Hair Extensions | Extensions & More</title>
+    <meta name="description" content="Transparante prijzen voor hair extensions. Kies merk, behandeling, lengte en gram — bereken zelf je totaal. Intake gratis.">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/tailwind-config.js"></script>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
+    <link rel="stylesheet" href="js/site-foundation.css">
+
     <style>
-        @media (max-width: 767px) {
-            #nav-menu.open { display: flex !important; }
+        .price-select {
+            appearance: none;
+            background: transparent;
+            border: 1px solid rgba(80,74,74,0.2);
+            padding: 1rem 3rem 1rem 1.25rem;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #0b0b0b;
+            cursor: pointer;
+            transition: border-color 0.4s ease, background 0.4s ease;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1 L6 6 L11 1' stroke='%23504a4a' stroke-width='1' fill='none'/></svg>");
+            background-repeat: no-repeat;
+            background-position: right 1.25rem center;
+            min-width: 100%;
+        }
+        .price-select:focus {
+            outline: none;
+            border-color: #0b0b0b;
+            background-color: white;
+        }
+        .price-select:disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
         }
     </style>
 </head>
-<body class="bg-off-white text-rich-black font-sans font-light antialiased overflow-x-hidden">
+
+<body class="text-rich-black font-sans font-light antialiased grain bg-[#f3f1ec]">
+
+    <div id="scroll-progress"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
 
     <div data-include="layout/nav.html"></div>
 
-    <header class="pt-48 pb-24 bg-soft-cream text-center relative overflow-hidden">
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-px bg-taupe-dark/20"></div>
-        <div class="w-[88%] max-w-3xl mx-auto">
-            <span class="text-taupe-dark uppercase tracking-[0.45em] font-medium text-[0.6rem] block mb-6 opacity-90">Tarieven</span>
-            <h1 class="text-rich-black flex flex-col items-center leading-none mb-8" 
-                style="font-size: clamp(2.5rem, 6vw, 4.5rem);">
-                <span class="font-sans font-light uppercase tracking-[0.15em] text-[0.45em] mb-4 opacity-70">Onze</span>
-                <span class="font-display italic font-light">Prijzen</span>
-            </h1>
-            <div class="w-12 h-px bg-taupe-dark/30 mx-auto mt-5 mb-8"></div>
-            <p class="text-taupe-dark font-sans font-light leading-loose text-xs md:text-sm italic text-center max-w-xl mx-auto">
-                Inclusief inzetten, snijden en stylen. Prijzen kunnen variëren op basis van lengte en dikte.
-            </p>
-        </div>
-    </header>
+    <main>
 
-    <main class="space-y-0">
-        
-        <section class="py-24 bg-off-white" data-aos="fade-up">
-            <div class="w-[88%] max-w-2xl mx-auto text-center">
-                <h3 class="font-display italic text-2xl mb-8 text-rich-black">Intake consult</h3>
-                <div class="flex justify-between items-center py-8 px-10 bg-[#504a4a] shadow-xl rounded-sm">
-                    <span class="text-[0.65rem] uppercase tracking-[0.3em] font-bold text-white">Intake Hair Extensions</span>
-                    <span class="font-display italic text-3xl text-[#e5e4df]">Gratis</span>
+        <!-- Hero header -->
+        <section class="relative pt-32 md:pt-40 pb-20 md:pb-28 overflow-hidden bg-[#e5e4df]">
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.05]" style="font-size: clamp(20rem, 50vw, 48rem);">€</span>
+            </div>
+
+            <div class="w-[90%] max-w-5xl mx-auto relative z-10 text-center">
+                <h1 class="text-[#0b0b0b] font-display italic font-light leading-[0.9] mb-10 tracking-[-0.02em]"
+                    style="font-size: clamp(2.8rem, 8vw, 6.5rem);" data-aos="fade-up">
+                    <span class="block">Transparante</span>
+                    <span class="block text-[#504a4a]">prijzen.</span>
+                </h1>
+
+                <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base max-w-2xl mx-auto mb-10" data-aos="fade-up" data-aos-delay="100">
+                    Volledig afgestemd op jouw wensen — kies merk, behandeling, lengte en gewicht en zie direct je totaalprijs.
+                </p>
+
+                <!-- Intake gratis -->
+                <div class="inline-flex items-center gap-4 bg-white/60 backdrop-blur-sm px-6 py-3 border border-[#504a4a]/15" data-aos="fade-up" data-aos-delay="200">
+                    <span class="text-[10px] uppercase tracking-[0.4em] text-[#504a4a]">Intake hair extensions</span>
+                    <div class="w-px h-4 bg-[#504a4a]/30"></div>
+                    <span class="font-display italic text-xl text-[#0b0b0b]">Gratis</span>
                 </div>
             </div>
         </section>
 
-        <section class="py-24 bg-off-white" data-aos="fade-up">
-            <div class="w-[88%] max-w-5xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2 class="font-display italic text-4xl text-rich-black">Blend Your Hair</h2>
-                    <div class="w-10 h-px bg-[#504a4a]/20 mx-auto mt-4"></div>
+        <!-- Calculator -->
+        <section class="relative bg-white py-24 md:py-32 overflow-hidden">
+            <div class="w-[90%] max-w-5xl mx-auto">
+
+                <div class="text-center mb-16 md:mb-20" data-aos="fade-up">
+                    <h2 class="font-display italic font-light text-[#0b0b0b] leading-[0.95] tracking-[-0.02em]"
+                        style="font-size: clamp(2rem, 4.5vw, 3.5rem);">
+                        <span class="block">Bereken jouw</span>
+                        <span class="block text-[#504a4a]">totaalprijs.</span>
+                    </h2>
+                    <p class="text-[#504a4a] text-sm font-light leading-loose mt-8 max-w-xl mx-auto">
+                        Kies merk, type behandeling, lengte en gram. Zodra alles is ingevuld verschijnt jouw prijs.
+                    </p>
                 </div>
-                <div class="grid md:grid-cols-2 gap-10">
-                    <div class="bg-white p-10 border border-[#504a4a]/10 shadow-sm hover:shadow-xl transition-all duration-700">
-                        <h4 class="font-display italic text-2xl mb-2 text-rich-black">Volume</h4>
-                        <p class="text-[9px] uppercase tracking-[0.3em] text-[#504a4a]/70 mb-8 font-medium">35 CM | 45 CM | 55 CM</p>
-                        <span class="font-display italic text-3xl text-[#504a4a]">Vanaf €295,-</span>
-                        <p class="mt-8 text-[11px] text-[#504a4a]/60 italic border-t border-[#504a4a]/10 pt-6">Inclusief inzetten en knippen.</p>
+
+                <!-- Form -->
+                <div class="bg-[#f3f1ec] p-8 md:p-14 border border-[#504a4a]/10 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.18)]" data-aos="fade-up" data-aos-delay="100">
+
+                    <div class="grid md:grid-cols-2 gap-6 md:gap-8 mb-10">
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-[0.35em] text-[#504a4a] mb-3">01 · Merk</label>
+                            <select id="pc-brand" class="price-select">
+                                <option value="">— kies merk —</option>
+                                <option value="manes">Manes</option>
+                                <option value="indian">Indian Gold</option>
+                                <option value="humano_uni">Humano Hair · uni kleur</option>
+                                <option value="humano_bal">Humano Hair · balayage</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-[0.35em] text-[#504a4a] mb-3">02 · Behandeling</label>
+                            <select id="pc-type" class="price-select" disabled>
+                                <option value="">— kies behandeling —</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-[0.35em] text-[#504a4a] mb-3">03 · Lengte</label>
+                            <select id="pc-length" class="price-select" disabled>
+                                <option value="">— kies lengte —</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-[0.35em] text-[#504a4a] mb-3">04 · Gewicht</label>
+                            <select id="pc-grams" class="price-select" disabled>
+                                <option value="">— kies gram —</option>
+                            </select>
+                        </div>
                     </div>
-                    <div class="bg-white p-10 border border-[#504a4a]/10 shadow-sm hover:shadow-xl transition-all duration-700">
-                        <h4 class="font-display italic text-2xl mb-2 text-rich-black">Volume & Verlengen</h4>
-                        <p class="text-[9px] uppercase tracking-[0.3em] text-[#504a4a]/70 mb-8 font-medium">35 CM | 45 CM | 55 CM</p>
-                        <span class="font-display italic text-3xl text-[#504a4a]">Vanaf €330,-</span>
-                        <p class="mt-8 text-[11px] text-[#504a4a]/60 italic border-t border-[#504a4a]/10 pt-6">Inclusief inzetten en knippen.</p>
+
+                    <!-- Total -->
+                    <div class="border-t border-[#504a4a]/15 pt-10 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
+                        <div>
+                            <span class="block text-[10px] uppercase tracking-[0.4em] text-[#504a4a] mb-3">Totaalprijs</span>
+                            <span id="pc-total" class="font-display italic text-5xl md:text-7xl text-[#0b0b0b] leading-none block">—</span>
+                            <p class="text-[11px] text-[#504a4a]/70 italic mt-4">Inclusief plaatsing, snijden en stylen.</p>
+                        </div>
+                        <span class="magnetic">
+                            <a id="pc-cta" href="afspraak.html"
+                               class="btn-primary group bg-[#0b0b0b] text-[#e5e4df] px-10 py-5 uppercase tracking-[0.3em] text-[0.65rem] font-medium hover:text-[#0b0b0b]">
+                                <span class="label">Boek deze behandeling</span>
+                                <i class="fas fa-arrow-right text-[9px] btn-arrow"></i>
+                            </a>
+                        </span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="py-32 bg-[#504a4a] text-white" data-aos="fade-up">
-            <div class="w-[88%] max-w-5xl mx-auto">
-                <div class="text-center mb-16">
-                    <h2 class="font-display italic text-4xl text-[#e5e4df]">Humano Hair</h2>
-                    <div class="w-10 h-px bg-[#bfb5b3]/30 mx-auto mt-4"></div>
-                </div>
-                <div class="grid md:grid-cols-2 gap-10">
-                    <div class="bg-white/5 p-10 border border-white/10 shadow-2xl space-y-8 backdrop-blur-sm">
-                        <h4 class="font-display italic text-2xl text-[#e5e4df]">Uni kleuren</h4>
-                        <p class="text-[9px] uppercase tracking-[0.3em] text-[#bfb5b3] font-medium">40 CM | 55 CM | 65 CM</p>
-                        <div class="space-y-5 text-[0.65rem] font-bold uppercase tracking-[0.2em]">
-                            <div class="flex justify-between border-b border-white/10 pb-3"><span>40 CM</span><span class="text-[#bfb5b3]">Vanaf €285,-</span></div>
-                            <div class="flex justify-between border-b border-white/10 pb-3"><span>55 CM</span><span class="text-[#bfb5b3]">Vanaf €345,-</span></div>
-                            <div class="flex justify-between border-b border-white/10 pb-3"><span>65 CM</span><span class="text-[#bfb5b3]">Vanaf €375,-</span></div>
-                        </div>
+        <!-- Wat is inbegrepen + merken context -->
+        <section class="relative bg-[#0b0b0b] text-[#e5e4df] py-24 md:py-32 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-[28rem] h-[28rem] bg-[#bfb5b3]/8 blur-[120px] rounded-full"></div>
+
+            <div class="w-[90%] max-w-6xl mx-auto relative z-10">
+
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-20">
+
+                    <div class="lg:col-span-5" data-aos="fade-up">
+                        <h2 class="font-display italic font-light text-[#e5e4df] leading-[0.95] tracking-[-0.02em]"
+                            style="font-size: clamp(2rem, 4.5vw, 3.5rem);">
+                            <span class="block">Wat zit er in</span>
+                            <span class="block text-[#bfb5b3]/80">de prijs?</span>
+                        </h2>
                     </div>
-                    <div class="bg-white/5 p-10 border border-white/10 shadow-2xl space-y-8 backdrop-blur-sm">
-                        <h4 class="font-display italic text-2xl text-[#e5e4df]">Balayage kleuren</h4>
-                        <p class="text-[9px] uppercase tracking-[0.3em] text-[#bfb5b3] font-medium">40 CM | 55 CM | 65 CM</p>
-                        <div class="space-y-5 text-[0.65rem] font-bold uppercase tracking-[0.2em]">
-                            <div class="flex justify-between border-b border-white/10 pb-3"><span>40 CM</span><span class="text-[#bfb5b3]">Vanaf €325,-</span></div>
-                            <div class="flex justify-between border-b border-white/10 pb-3"><span>55 CM</span><span class="text-[#bfb5b3]">Vanaf €385,-</span></div>
-                            <div class="flex justify-between border-b border-white/10 pb-3"><span>65 CM</span><span class="text-[#bfb5b3]">Vanaf €400,-</span></div>
-                        </div>
+
+                    <div class="lg:col-span-7" data-aos="fade-up" data-aos-delay="100">
+                        <ul class="space-y-6">
+                            <li class="flex items-start gap-5 border-b border-[#bfb5b3]/15 pb-6">
+                                <span class="font-display italic text-2xl text-[#bfb5b3]/60 leading-none mt-1">●</span>
+                                <div>
+                                    <h4 class="text-white font-medium uppercase tracking-[0.25em] text-[0.7rem] mb-2">Plaatsing</h4>
+                                    <p class="text-[#e5e4df]/75 text-[14px] leading-loose font-light">Volledige hairweave-behandeling — naadloos verweven met je eigen haar, zonder ringen, lijm of chemicaliën.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-5 border-b border-[#bfb5b3]/15 pb-6">
+                                <span class="font-display italic text-2xl text-[#bfb5b3]/60 leading-none mt-1">●</span>
+                                <div>
+                                    <h4 class="text-white font-medium uppercase tracking-[0.25em] text-[0.7rem] mb-2">Snijden &amp; stylen</h4>
+                                    <p class="text-[#e5e4df]/75 text-[14px] leading-loose font-light">Op maat geknipt en gestyled in de salon, zodat je direct met je eindresultaat de deur uit gaat.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-5 border-b border-[#bfb5b3]/15 pb-6">
+                                <span class="font-display italic text-2xl text-[#bfb5b3]/60 leading-none mt-1">●</span>
+                                <div>
+                                    <h4 class="text-white font-medium uppercase tracking-[0.25em] text-[0.7rem] mb-2">Premium haar</h4>
+                                    <p class="text-[#e5e4df]/75 text-[14px] leading-loose font-light">Kies uit <span class="text-white">Manes</span>, <span class="text-white">Indian Gold</span> of <span class="text-white">Humano Hair</span> (uni of balayage). Allemaal hoogwaardig.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-5">
+                                <span class="font-display italic text-2xl text-[#bfb5b3]/60 leading-none mt-1">●</span>
+                                <div>
+                                    <h4 class="text-white font-medium uppercase tracking-[0.25em] text-[0.7rem] mb-2">Gratis intake</h4>
+                                    <p class="text-[#e5e4df]/75 text-[14px] leading-loose font-light">Een vrijblijvend adviesgesprek voor de behandeling — eerlijk advies, zonder verplichting.</p>
+                                </div>
+                            </li>
+                        </ul>
                     </div>
                 </div>
-                <p class="mt-12 text-center text-[10px] text-[#bfb5b3] uppercase tracking-[0.2em] italic">De prijs kan variëren afhankelijk van de lengte en dikte van je haar.</p>
+            </div>
+        </section>
+
+        <!-- Vragen over jouw match -->
+        <section class="relative bg-[#e5e4df] py-24 md:py-32 overflow-hidden text-center">
+            <div class="w-[90%] max-w-3xl mx-auto">
+                <h3 class="font-display italic font-light text-[#0b0b0b] leading-[1.05] mb-8 tracking-[-0.01em]"
+                    style="font-size: clamp(1.8rem, 4.5vw, 3rem);" data-aos="fade-up">
+                    Niet zeker welke combinatie bij je past?
+                </h3>
+                <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base mb-12" data-aos="fade-up" data-aos-delay="80">
+                    Plan een vrijblijvend intake-gesprek. We kijken samen naar jouw haar, wensen en het type behandeling dat het beste werkt — eerlijk en zonder druk.
+                </p>
+                <span class="magnetic inline-block" data-aos="fade-up" data-aos-delay="160">
+                    <a href="afspraak.html"
+                       class="btn-primary group bg-[#0b0b0b] text-[#e5e4df] px-12 py-5 uppercase tracking-[0.3em] text-[0.65rem] font-medium hover:text-[#0b0b0b]">
+                        <span class="label">Plan een intake (gratis)</span>
+                        <i class="fas fa-arrow-right text-[9px] btn-arrow"></i>
+                    </a>
+                </span>
             </div>
         </section>
     </main>
-
-    <div data-include="sections/afspraak.html"></div>
     <div data-include="sections/footer.html"></div>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/site-foundation.js"></script>
     <script>
-        async function loadIncludes() {
-            const slots = document.querySelectorAll('[data-include]');
-            await Promise.all([...slots].map(async (el) => {
-                const url = el.dataset.include;
-                try {
-                    const res = await fetch(url + '?t=' + Date.now());
-                    if (res.ok) {
-                        el.innerHTML = await res.text();
-                    }
-                } catch (e) { console.error('Error:', e); }
-            }));
+        const PRICES = {
+            manes: {
+                label: 'Manes',
+                volume: {
+                    35: { 40: 295 },
+                    45: { 40: 320 },
+                    55: { 40: 345 },
+                    65: { 40: 375 }
+                },
+                vol_lengte: {
+                    35: { 80: 485, 120: 691 },
+                    45: { 80: 610, 120: 830, 160: 990 },
+                    55: { 80: 680, 120: 910, 160: 1080 },
+                    65: { 80: 750, 120: 1000, 160: 1195 }
+                }
+            },
+            indian: {
+                label: 'Indian Gold',
+                volume: {
+                    35: { 20: 95, 40: 175 },
+                    45: { 20: 109, 40: 206 },
+                    55: { 20: 125, 40: 240 }
+                },
+                vol_lengte: {
+                    35: { 60: 256, 80: 338, 100: 452, 120: 505 },
+                    45: { 60: 304, 80: 405, 100: 500, 120: 600 },
+                    55: { 60: 350, 80: 465, 100: 580, 120: 690 }
+                }
+            },
+            humano_uni: {
+                label: 'Humano Hair · uni',
+                volume: {
+                    40: { 50: 285 },
+                    55: { 60: 345 },
+                    65: { 70: 375 }
+                },
+                vol_lengte: {
+                    40: { 100: 500, 150: 640, 200: 795 },
+                    55: { 120: 625, 180: 820, 240: 900 },
+                    65: { 140: 700, 210: 940, 280: 1075 }
+                }
+            },
+            humano_bal: {
+                label: 'Humano Hair · balayage',
+                volume: {
+                    40: { 50: 325 },
+                    55: { 60: 385 },
+                    65: { 70: 400 }
+                },
+                vol_lengte: {
+                    40: { 100: 540, 150: 665, 200: 815 },
+                    55: { 120: 665, 180: 845, 240: 920 },
+                    65: { 140: 740, 210: 975, 280: 1100 }
+                }
+            }
+        };
+
+        const TYPE_LABELS = {
+            volume: 'Volume',
+            vol_lengte: 'Volume & verlenging'
+        };
+
+        const $brand  = document.getElementById('pc-brand');
+        const $type   = document.getElementById('pc-type');
+        const $length = document.getElementById('pc-length');
+        const $grams  = document.getElementById('pc-grams');
+        const $total  = document.getElementById('pc-total');
+
+        function resetSelect(sel, placeholder) {
+            sel.innerHTML = `<option value="">${placeholder}</option>`;
+            sel.disabled = true;
+        }
+        function fillSelect(sel, items, placeholder, formatter) {
+            sel.innerHTML = `<option value="">${placeholder}</option>` +
+                items.map(v => `<option value="${v}">${formatter ? formatter(v) : v}</option>`).join('');
+            sel.disabled = false;
+        }
+        function updateTotal() {
+            const b = $brand.value, t = $type.value, l = $length.value, g = $grams.value;
+            if (b && t && l && g && PRICES[b]?.[t]?.[l]?.[g]) {
+                $total.innerText = `€ ${PRICES[b][t][l][g]}`;
+            } else {
+                $total.innerText = '—';
+            }
         }
 
-        loadIncludes().then(() => {
-            AOS.init({ once: true, duration: 1000 });
-
-            const hamburger = document.getElementById('hamburger');
-            const navMenu = document.getElementById('nav-menu');
-            const bars = hamburger ? hamburger.querySelectorAll('span') : [];
-            const currentPath = window.location.pathname.split("/").pop() || "index.html";
-
-            document.querySelectorAll('.nav-link').forEach(link => {
-                const linkPath = link.getAttribute('href');
-                if (linkPath === currentPath) {
-                    link.classList.remove('text-taupe-dark');
-                    link.classList.add('text-rich-black', 'font-medium', 'border-b', 'border-rich-black/30', 'pb-1');
-                }
-            });
-
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', () => {
-                    const open = navMenu.classList.toggle('open');
-                    bars[0].style.transform = open ? 'rotate(45deg) translate(5px, 5px)' : '';
-                    bars[1].style.opacity = open ? '0' : '';
-                    bars[2].style.transform = open ? 'rotate(-45deg) translate(5px, -5px)' : '';
-                });
-            }
+        $brand.addEventListener('change', () => {
+            resetSelect($type, '— kies behandeling —');
+            resetSelect($length, '— kies lengte —');
+            resetSelect($grams, '— kies gram —');
+            updateTotal();
+            if (!$brand.value) return;
+            const types = Object.keys(PRICES[$brand.value]).filter(k => k !== 'label');
+            fillSelect($type, types, '— kies behandeling —', v => TYPE_LABELS[v]);
         });
+
+        $type.addEventListener('change', () => {
+            resetSelect($length, '— kies lengte —');
+            resetSelect($grams, '— kies gram —');
+            updateTotal();
+            if (!$type.value) return;
+            const lengths = Object.keys(PRICES[$brand.value][$type.value]);
+            fillSelect($length, lengths, '— kies lengte —', v => `${v} cm`);
+        });
+
+        $length.addEventListener('change', () => {
+            resetSelect($grams, '— kies gram —');
+            updateTotal();
+            if (!$length.value) return;
+            const grams = Object.keys(PRICES[$brand.value][$type.value][$length.value]);
+            fillSelect($grams, grams, '— kies gram —', v => `${v} gram`);
+        });
+
+        $grams.addEventListener('change', updateTotal);
+
+        SiteFoundation.bootstrap();
     </script>
 </body>
 </html>

@@ -3,151 +3,208 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Afspraak Maken | Extensions & More</title>
-    
+    <title>Afspraak & Contact | Extensions & More</title>
+    <meta name="description" content="Plan een vrijblijvend adviesgesprek of behandeling. WhatsApp, telefoon of e-mail — we reageren snel.">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/tailwind-config.js"></script>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <style>
-        @media (max-width: 767px) {
-            #nav-menu.open { display: flex !important; }
-        }
-    </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="js/site-foundation.css">
 </head>
-<body class="bg-off-white text-rich-black font-sans font-light antialiased overflow-x-hidden">
+
+<body class="text-rich-black font-sans font-light antialiased grain bg-[#f3f1ec]">
+
+    <div id="scroll-progress"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
 
     <div data-include="layout/nav.html"></div>
 
-    <header class="pt-48 pb-24 bg-rich-black text-center relative overflow-hidden">
-        <div class="absolute top-0 left-0 right-0 h-px bg-desert-taupe/20"></div>
-        <div class="w-[88%] max-w-3xl mx-auto relative z-10">
-            <span class="text-desert-taupe uppercase tracking-[0.45em] font-medium text-[0.6rem] block mb-6">Start jouw transformatie</span>
-            <h1 class="text-soft-cream flex flex-col items-center leading-none mb-8" 
-                style="font-size: clamp(2.5rem, 6vw, 4.5rem);">
-                <span class="font-sans font-light uppercase tracking-[0.15em] text-[0.45em] mb-4 opacity-50">Maak een</span>
-                <span class="font-display italic font-light">Afspraak</span>
-            </h1>
-            <div class="w-12 h-px bg-desert-taupe/30 mx-auto mt-5"></div>
-        </div>
-        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.02]">
-            <span class="font-display italic text-[30rem] text-desert-taupe">A</span>
-        </div>
-    </header>
+    <main>
 
-    <main class="w-[88%] max-w-6xl mx-auto py-24">
-        <div class="grid lg:grid-cols-2 gap-20">
-            
-            <div class="space-y-16">
-                <div class="text-center lg:text-left">
-                    <h2 class="text-rich-black flex flex-col items-center lg:items-start leading-none mb-8" 
-                        style="font-size: clamp(1.8rem, 4vw, 2.6rem);">
-                        <span class="font-sans font-light uppercase tracking-[0.2em] text-[0.4em] mb-3 opacity-70">Hoe wil je</span>
-                        <span class="font-display italic font-light">contact opnemen?</span>
-                    </h2>
-                    <p class="text-taupe-dark font-sans font-light text-sm md:text-base leading-loose max-w-xl mx-auto lg:mx-0">
-                        Voor het inplannen van een behandeling of een vrijblijvend adviesgesprek kun je contact opnemen via onderstaande kanalen. Ik reageer doorgaans binnen enkele uren.
+        <!-- Hero header -->
+        <section class="relative pt-32 md:pt-40 pb-20 md:pb-28 overflow-hidden bg-[#e5e4df]">
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.05]" style="font-size: clamp(20rem, 50vw, 48rem);">A</span>
+            </div>
+
+            <div class="w-[90%] max-w-5xl mx-auto relative z-10 text-center">
+                <h1 class="text-[#0b0b0b] font-display italic font-light leading-[0.9] mb-10 tracking-[-0.02em]"
+                    style="font-size: clamp(2.8rem, 8vw, 6.5rem);" data-aos="fade-up">
+                    <span class="block">Plan jouw</span>
+                    <span class="block text-[#504a4a]">afspraak.</span>
+                </h1>
+
+                <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Voor het inplannen van een behandeling of een vrijblijvend adviesgesprek kun je contact opnemen via onderstaande kanalen. Ik reageer doorgaans binnen enkele uren.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact cards -->
+        <section class="relative bg-white py-24 md:py-32 overflow-hidden">
+            <div class="w-[90%] max-w-6xl mx-auto">
+
+                <div class="grid md:grid-cols-3 gap-6 md:gap-8 mb-20">
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/31651579511" target="_blank"
+                       class="group relative bg-[#f3f1ec] border border-[#504a4a]/10 p-10 md:p-12 flex flex-col justify-between min-h-[18rem] transition-all duration-700 hover:bg-[#0b0b0b] hover:border-[#0b0b0b]"
+                       data-aos="fade-up">
+                        <div>
+                            <span class="font-display italic text-4xl text-[#bfb5b3] group-hover:text-[#bfb5b3] block mb-8 leading-none">01</span>
+                            <i class="fab fa-whatsapp text-3xl text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 mb-8 block"></i>
+                            <span class="block uppercase tracking-[0.35em] text-[10px] text-[#504a4a] group-hover:text-[#bfb5b3] mb-3 transition-colors duration-700">Snel &amp; direct</span>
+                            <h3 class="font-display italic text-3xl text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 leading-none">WhatsApp</h3>
+                        </div>
+                        <div class="flex items-center gap-3 text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 mt-8">
+                            <span class="text-[11px] uppercase tracking-[0.3em]">Open chat</span>
+                            <i class="fas fa-arrow-right text-[9px] transition-transform duration-500 group-hover:translate-x-1"></i>
+                        </div>
+                    </a>
+
+                    <!-- Bellen -->
+                    <a href="tel:0651579511"
+                       class="group relative bg-[#f3f1ec] border border-[#504a4a]/10 p-10 md:p-12 flex flex-col justify-between min-h-[18rem] transition-all duration-700 hover:bg-[#0b0b0b] hover:border-[#0b0b0b]"
+                       data-aos="fade-up" data-aos-delay="80">
+                        <div>
+                            <span class="font-display italic text-4xl text-[#bfb5b3] block mb-8 leading-none">02</span>
+                            <i class="fas fa-phone-alt text-2xl text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 mb-8 block"></i>
+                            <span class="block uppercase tracking-[0.35em] text-[10px] text-[#504a4a] group-hover:text-[#bfb5b3] mb-3 transition-colors duration-700">Persoonlijk gesprek</span>
+                            <h3 class="font-display italic text-3xl text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 leading-none">06 51579511</h3>
+                        </div>
+                        <div class="flex items-center gap-3 text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 mt-8">
+                            <span class="text-[11px] uppercase tracking-[0.3em]">Bel direct</span>
+                            <i class="fas fa-arrow-right text-[9px] transition-transform duration-500 group-hover:translate-x-1"></i>
+                        </div>
+                    </a>
+
+                    <!-- E-mail -->
+                    <a href="mailto:info@extensionsandmore.nl"
+                       class="group relative bg-[#f3f1ec] border border-[#504a4a]/10 p-10 md:p-12 flex flex-col justify-between min-h-[18rem] transition-all duration-700 hover:bg-[#0b0b0b] hover:border-[#0b0b0b]"
+                       data-aos="fade-up" data-aos-delay="160">
+                        <div>
+                            <span class="font-display italic text-4xl text-[#bfb5b3] block mb-8 leading-none">03</span>
+                            <i class="far fa-envelope text-2xl text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 mb-8 block"></i>
+                            <span class="block uppercase tracking-[0.35em] text-[10px] text-[#504a4a] group-hover:text-[#bfb5b3] mb-3 transition-colors duration-700">Uitgebreide vraag</span>
+                            <h3 class="font-display italic text-xl md:text-2xl text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 leading-tight break-all">info@extensionsandmore.nl</h3>
+                        </div>
+                        <div class="flex items-center gap-3 text-[#0b0b0b] group-hover:text-[#e5e4df] transition-colors duration-700 mt-8">
+                            <span class="text-[11px] uppercase tracking-[0.3em]">Stuur mail</span>
+                            <i class="fas fa-arrow-right text-[9px] transition-transform duration-500 group-hover:translate-x-1"></i>
+                        </div>
+                    </a>
+
+                </div>
+
+                <!-- Quote bar -->
+                <div class="border-t border-[#504a4a]/15 pt-16 flex flex-col md:flex-row items-center md:justify-between gap-8 text-center md:text-left" data-aos="fade-up">
+                    <p class="font-display italic text-2xl md:text-3xl text-[#0b0b0b] max-w-2xl leading-snug">
+                        "Kwaliteit en persoonlijke aandacht staan voorop. Ik neem graag de tijd voor jouw haarwensen."
                     </p>
-                </div>
-
-                <div class="grid gap-6">
-                    <a href="https://wa.me/31651579511" class="flex items-center gap-6 p-8 bg-white border border-taupe-dark/10 hover:border-[#504a4a]/40 transition-all group shadow-sm hover:shadow-xl duration-700">
-                        <div class="w-14 h-14 rounded-full bg-soft-cream flex items-center justify-center text-[#504a4a] group-hover:bg-[#504a4a] group-hover:text-white transition-all duration-500">
-                            <i class="fab fa-whatsapp text-2xl"></i>
-                        </div>
-                        <div>
-                            <span class="block text-[0.55rem] uppercase tracking-[0.3em] text-taupe-dark/60 font-bold mb-1">Snel & Direct</span>
-                            <span class="font-sans font-medium text-rich-black tracking-wide">WhatsApp</span>
-                        </div>
-                    </a>
-
-                    <a href="tel:0651579511" class="flex items-center gap-6 p-8 bg-white border border-taupe-dark/10 hover:border-[#504a4a]/40 transition-all group shadow-sm hover:shadow-xl duration-700">
-                        <div class="w-14 h-14 rounded-full bg-soft-cream flex items-center justify-center text-[#504a4a] group-hover:bg-[#504a4a] group-hover:text-white transition-all duration-500">
-                            <i class="fas fa-phone-alt text-xl"></i>
-                        </div>
-                        <div>
-                            <span class="block text-[0.55rem] uppercase tracking-[0.3em] text-taupe-dark/60 font-bold mb-1">Bellen</span>
-                            <span class="font-sans font-medium text-rich-black tracking-wide">06 51579511</span>
-                        </div>
-                    </a>
-
-                    <a href="mailto:info@extensionsandmore.nl" class="flex items-center gap-6 p-8 bg-white border border-taupe-dark/10 hover:border-[#504a4a]/40 transition-all group shadow-sm hover:shadow-xl duration-700">
-                        <div class="w-14 h-14 rounded-full bg-soft-cream flex items-center justify-center text-[#504a4a] group-hover:bg-[#504a4a] group-hover:text-white transition-all duration-500">
-                            <i class="far fa-envelope text-xl"></i>
-                        </div>
-                        <div>
-                            <span class="block text-[0.55rem] uppercase tracking-[0.3em] text-taupe-dark/70 font-bold mb-1">E-mail</span>
-                            <span class="font-sans font-medium text-rich-black tracking-wide">info@extensionsandmore.nl</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-
-            <div class="bg-[#504a4a] p-12 md:p-20 flex flex-col justify-center border border-white/5 relative overflow-hidden shadow-2xl">
-                <div class="absolute -top-24 -right-24 w-64 h-64 bg-white/5 blur-[80px] rounded-full"></div>
-                
-                <h3 class="font-display italic text-3xl mb-10 text-[#e5e4df] relative z-10 text-center lg:text-left">Locatie & Beschikbaarheid</h3>
-                
-                <div class="space-y-10 text-sm leading-loose text-[#e5e4df]/80 font-sans font-light relative z-10">
-                    <div class="text-center lg:text-left">
-                        <span class="block font-sans font-bold text-white uppercase tracking-[0.25em] text-[0.6rem] mb-3 opacity-90">Adres</span>
-                        <p class="leading-relaxed">De Houtwerf 13<br>7054 CR Westendorp</p>
-                    </div>
-
-                    <div class="text-center lg:text-left">
-                        <span class="block font-sans font-bold text-white uppercase tracking-[0.25em] text-[0.6rem] mb-3 opacity-90">Beschikbaarheid</span>
-                        <p class="leading-relaxed px-4 lg:px-0">Behandelingen vinden uitsluitend plaats op afspraak. Neem contact op voor de actuele beschikbaarheid overdag of in de avonduren.</p>
-                    </div>
-
-                    <div class="pt-10 border-t border-white/10 text-center lg:text-left">
-                        <p class="italic text-xs leading-loose text-[#bfb5b3]">"Kwaliteit en persoonlijke aandacht staan voorop. Ik neem graag de tijd voor jouw haarwensen."</p>
-                        <span class="block mt-6 font-display italic text-xl text-[#e5e4df]">Jennifer</span>
+                    <div class="flex flex-col items-center md:items-end">
+                        <span class="font-display italic text-2xl text-[#0b0b0b]">Jennifer</span>
+                        <span class="uppercase tracking-[0.4em] text-[9px] text-[#504a4a] mt-2">van de Kamp</span>
                     </div>
                 </div>
             </div>
+        </section>
 
-        </div>
+        <!-- Locatie & Beschikbaarheid -->
+        <section class="relative bg-[#0b0b0b] py-24 md:py-36 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-[28rem] h-[28rem] bg-[#bfb5b3]/8 blur-[120px] rounded-full"></div>
+            <div class="absolute -bottom-40 -left-40 w-[28rem] h-[28rem] bg-[#bfb5b3]/5 blur-[120px] rounded-full"></div>
+
+            <div class="w-[90%] max-w-7xl mx-auto relative z-10">
+
+                <div class="grid lg:grid-cols-2 gap-16 md:gap-20 items-center">
+
+                    <!-- Info -->
+                    <div data-aos="fade-up">
+                        <h2 class="font-display italic font-light text-[#e5e4df] leading-[0.9] mb-12 tracking-[-0.02em]"
+                            style="font-size: clamp(2.2rem, 5.5vw, 4.5rem);">
+                            <span class="block">Locatie &amp;</span>
+                            <span class="block text-[#bfb5b3]">beschikbaarheid.</span>
+                        </h2>
+
+                        <div class="space-y-10">
+                            <div class="border-t border-[#bfb5b3]/15 pt-6">
+                                <span class="font-display italic text-3xl text-[#bfb5b3]/50 leading-none block mb-4">01</span>
+                                <h4 class="text-white font-medium uppercase tracking-[0.3em] text-[0.65rem] mb-4">Adres</h4>
+                                <p class="text-[#e5e4df]/80 text-[15px] font-light leading-relaxed">
+                                    De Houtwerf 13<br>
+                                    7054 CR Westendorp
+                                </p>
+                            </div>
+
+                            <div class="border-t border-[#bfb5b3]/15 pt-6">
+                                <span class="font-display italic text-3xl text-[#bfb5b3]/50 leading-none block mb-4">02</span>
+                                <h4 class="text-white font-medium uppercase tracking-[0.3em] text-[0.65rem] mb-4">Beschikbaarheid</h4>
+                                <p class="text-[#e5e4df]/80 text-[15px] font-light leading-relaxed mb-2">
+                                    Behandelingen vinden uitsluitend plaats op afspraak.
+                                </p>
+                                <p class="text-[#e5e4df]/80 text-[15px] font-light leading-relaxed">
+                                    Neem contact op voor de actuele beschikbaarheid <span class="text-white">overdag of in de avonduren</span>.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="mt-12">
+                            <span class="magnetic inline-block">
+                                <a href="https://www.google.com/maps/dir/?api=1&destination=De+Houtwerf+13+Westendorp" target="_blank"
+                                   class="btn-primary group bg-[#e5e4df] text-[#0b0b0b] px-10 py-5 uppercase tracking-[0.3em] text-[0.65rem] font-bold hover:text-[#e5e4df]">
+                                    <span class="label">Plan route via Google Maps</span>
+                                    <i class="fas fa-arrow-right text-[9px] btn-arrow"></i>
+                                </a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Map embed -->
+                    <div class="relative aspect-[4/5] md:aspect-square overflow-hidden border border-[#bfb5b3]/15 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.5)]" data-aos="fade-up" data-aos-delay="100">
+                        <iframe
+                            src="https://www.google.com/maps?q=De+Houtwerf+13+7054+CR+Westendorp&output=embed"
+                            class="absolute inset-0 w-full h-full grayscale-[80%] contrast-[90%]"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Locatie Extensions & More"></iframe>
+                        <!-- Overlay branding -->
+                        <div class="absolute bottom-6 left-6 bg-[#0b0b0b]/90 backdrop-blur-md text-[#e5e4df] px-6 py-4 pointer-events-none">
+                            <span class="font-display italic text-xl block leading-none">Extensions &amp; More</span>
+                            <span class="text-[10px] uppercase tracking-[0.3em] text-[#bfb5b3] mt-1 block">Westendorp</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews highlight strip -->
+        <section class="bg-[#f3f1ec] py-16 md:py-20 text-center" data-aos="fade-up">
+            <div class="w-[90%] max-w-3xl mx-auto">
+                <div class="flex gap-2 text-[#0b0b0b] text-lg justify-center mb-4">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="uppercase tracking-[0.4em] text-[10px] text-[#504a4a] mb-6">5 sterren · Google Reviews</p>
+                <p class="font-display italic text-xl md:text-2xl text-[#0b0b0b] leading-snug">
+                    "Super blij met mijn extensions. Het resultaat is heel natuurlijk en precies zoals ik had gehoopt."
+                </p>
+                <span class="block mt-6 text-[11px] uppercase tracking-[0.35em] text-[#504a4a]">— Emma Zijlstra</span>
+            </div>
+        </section>
     </main>
 
     <div data-include="sections/footer.html"></div>
 
-    <script>
-        async function loadIncludes() {
-            const slots = document.querySelectorAll('[data-include]');
-            await Promise.all([...slots].map(async (el) => {
-                const url = el.dataset.include;
-                try {
-                    const res = await fetch(url + '?t=' + Date.now());
-                    if (res.ok) { el.innerHTML = await res.text(); }
-                } catch (e) { console.error('Error:', e); }
-            }));
-        }
-
-        loadIncludes().then(() => {
-            const hamburger = document.getElementById('hamburger');
-            const navMenu   = document.getElementById('nav-menu');
-            const bars      = hamburger ? hamburger.querySelectorAll('span') : [];
-            const currentPath = window.location.pathname.split("/").pop() || "index.html";
-
-            document.querySelectorAll('.nav-link').forEach(link => {
-                const linkPath = link.getAttribute('href');
-                if (linkPath === currentPath) {
-                    link.classList.remove('text-taupe-dark');
-                    link.classList.add('text-rich-black', 'font-medium', 'border-b', 'border-rich-black/30', 'pb-1');
-                }
-            });
-
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', () => {
-                    const open = navMenu.classList.toggle('open');
-                    bars[0].style.transform = open ? 'rotate(45deg) translate(5px, 5px)' : '';
-                    bars[1].style.opacity   = open ? '0' : '';
-                    bars[2].style.transform = open ? 'rotate(-45deg) translate(5px, -5px)' : '';
-                });
-            }
-        });
-    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/site-foundation.js"></script>
+    <script>SiteFoundation.bootstrap();</script>
 </body>
 </html>

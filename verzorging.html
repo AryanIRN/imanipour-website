@@ -4,188 +4,285 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Verzorgingstips | Extensions & More</title>
-    
+    <meta name="description" content="De perfecte routine voor jouw haar en extensions — Argan Conditioner, Argan & Blue Shampoo, Leave In Conditioner en Shake & Protect Spray.">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/tailwind-config.js"></script>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <style>
-        .step-number { 
-            font-family: 'Cormorant Garamond', serif; 
-            font-style: italic; 
-            font-size: 6rem; 
-            line-height: 1; 
-            opacity: 0.15; 
-            position: absolute; 
-            top: -1.5rem; 
-            left: -1.5rem; 
-            z-index: 0; 
-            color: #504a4a; 
-        }
-        
-        @media (max-width: 767px) {
-            #nav-menu.open { display: flex !important; }
-        }
-    </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="js/site-foundation.css">
 </head>
-<body class="bg-off-white text-rich-black font-sans font-light antialiased overflow-x-hidden">
+
+<body class="text-rich-black font-sans font-light antialiased grain bg-[#f3f1ec]">
+
+    <div id="scroll-progress"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
 
     <div data-include="layout/nav.html"></div>
 
-    <header class="pt-48 pb-24 bg-rich-black text-center relative overflow-hidden text-white">
-        <div class="absolute top-0 left-0 right-0 h-px bg-desert-taupe/20"></div>
-        <div class="w-[88%] max-w-3xl mx-auto relative z-10">
-            <span class="text-desert-taupe uppercase tracking-[0.45em] font-medium text-[0.6rem] block mb-6">Exclusieve Salonproducten</span>
-            <h1 class="text-soft-cream flex flex-col items-center leading-none mb-8" 
-                style="font-size: clamp(2.5rem, 6vw, 4.5rem);">
-                <span class="font-sans font-light uppercase tracking-[0.15em] text-[0.45em] mb-4 opacity-50">Verzorgings</span>
-                <span class="font-display italic font-light">tips</span>
-            </h1>
-            <div class="w-12 h-px bg-desert-taupe/30 mx-auto mt-5 mb-8"></div>
-            <p class="text-soft-cream/70 font-sans font-light leading-loose text-xs md:text-sm max-w-xl mx-auto">
-                Extensions hebben geen natuurlijke voeding vanuit de hoofdhuid. Onze professionele productlijn is speciaal ontwikkeld voor optimaal behoud en is <strong class="text-soft-cream">exclusief verkrijgbaar in onze salon</strong> tijdens of na uw behandeling.
-            </p>
-        </div>
-        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.02]">
-            <span class="font-display italic text-[30rem] text-desert-taupe">V</span>
-        </div>
-    </header>
+    <main>
 
-    <main class="w-[88%] max-w-6xl mx-auto py-24 space-y-40">
+        <!-- Hero header -->
+        <section class="relative pt-32 md:pt-40 pb-20 md:pb-28 overflow-hidden bg-[#e5e4df]">
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.05]" style="font-size: clamp(20rem, 50vw, 48rem);">V</span>
+            </div>
 
-        <section class="flex flex-col md:flex-row gap-16 items-center">
-            <div class="w-full md:w-1/2 relative">
-                <span class="step-number">01</span>
-                <div class="relative z-10">
-                    <h2 class="font-display italic text-4xl mb-6 text-rich-black">Start met een zuivere basis</h2>
-                    <p class="leading-loose mb-10 text-taupe-dark font-sans font-light text-sm md:text-base">
-                        Borstel je haar altijd voor het wassen. Was je haar twee keer met de <strong class="text-rich-black">Argan Shampoo</strong>. De eerste keer verwijdert vuil en resten, de tweede keer voedt de haarschubben. Voor koele tinten adviseren wij de <strong class="text-rich-black">Blue Shampoo</strong>.
-                    </p>
-                    <div class="flex gap-4">
-                        <div class="text-center bg-off-white p-6 border border-taupe-dark/10 shadow-sm w-1/2">
-                            <p class="text-[9px] uppercase tracking-[0.3em] text-taupe-dark mb-3 font-bold">Essential</p>
-                            <h4 class="text-xs font-bold font-display italic text-rich-black">Argan Shampoo</h4>
-                            <p class="text-[9px] text-taupe-dark/60 mt-2 tracking-widest uppercase">250 ML</p>
+            <div class="w-[90%] max-w-5xl mx-auto relative z-10 text-center">
+                <h1 class="text-[#0b0b0b] font-display italic font-light leading-[0.9] mb-10 tracking-[-0.02em]"
+                    style="font-size: clamp(2.6rem, 7vw, 6rem);" data-aos="fade-up">
+                    <span class="block">De perfecte routine</span>
+                    <span class="block text-[#504a4a]">voor jouw extensions.</span>
+                </h1>
+
+                <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                    Met de juiste verzorging blijven jouw extensions langer mooi, zacht en natuurlijk ogend. Onze productlijn is speciaal ontwikkeld om jouw haar optimaal te voeden, beschermen en laten stralen.
+                </p>
+            </div>
+        </section>
+
+        <!-- Step 01: Argan Conditioner -->
+        <section class="relative bg-white py-20 md:py-32 overflow-hidden">
+            <div class="w-[90%] max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+
+                    <div class="lg:col-span-7 order-2 lg:order-1">
+                        <div class="flex items-baseline gap-5 mb-8" data-aos="fade-up">
+                            <span class="font-display italic text-5xl text-[#bfb5b3] leading-none">01</span>
+                            <span class="h-px flex-1 bg-[#504a4a]/15"></span>
+                            <span class="text-[0.55rem] uppercase tracking-[0.4em] text-[#504a4a]">Hydratatie</span>
                         </div>
-                        <div class="text-center bg-off-white p-6 border border-taupe-dark/10 shadow-sm w-1/2">
-                            <p class="text-[9px] uppercase tracking-[0.3em] text-taupe-dark mb-3 font-bold">Color Care</p>
-                            <h4 class="text-xs font-bold font-display italic text-rich-black">Blue Shampoo</h4>
-                            <p class="text-[9px] text-taupe-dark/60 mt-2 tracking-widest uppercase">250 ML</p>
+
+                        <h2 class="font-display italic font-light text-[#0b0b0b] leading-[0.95] mb-8 tracking-[-0.01em]"
+                            style="font-size: clamp(2rem, 4.5vw, 3.5rem);" data-aos="fade-up" data-aos-delay="80">
+                            <span class="block">Hydratatie en</span>
+                            <span class="block text-[#504a4a]">zachtheid als basis.</span>
+                        </h2>
+
+                        <p class="text-[#504a4a] font-light text-[15px] md:text-base leading-loose mb-10 max-w-xl" data-aos="fade-up" data-aos-delay="160">
+                            De <span class="text-[#0b0b0b] font-medium">Argan Conditioner</span> helpt om het haar intensief te voeden en soepel te houden. Ideaal voor extensions die extra zachtheid en verzorging nodig hebben, zonder het haar zwaar te maken.
+                        </p>
+
+                        <ul class="grid sm:grid-cols-3 gap-3 max-w-xl" data-aos="fade-up" data-aos-delay="240">
+                            <li class="bg-[#f3f1ec] border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">01</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Voedt intensief</span>
+                            </li>
+                            <li class="bg-[#f3f1ec] border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">02</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Maakt zijdezacht</span>
+                            </li>
+                            <li class="bg-[#f3f1ec] border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">03</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Tegen droog haar</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="lg:col-span-5 order-1 lg:order-2" data-aos="fade-up" data-aos-delay="100">
+                        <div class="relative bg-[#f3f1ec] aspect-square flex items-center justify-center p-12 border border-[#504a4a]/10 overflow-hidden">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <span class="font-display italic font-light text-[#504a4a]/5 leading-none" style="font-size: 18rem;">01</span>
+                            </div>
+                            <img src="fotos/products/product_conditioner.png" alt="Argan Conditioner" class="relative z-10 max-h-full object-contain drop-shadow-2xl">
                         </div>
                     </div>
+
                 </div>
-            </div>
-            <div class="w-full md:w-1/2 bg-soft-cream p-12 aspect-square flex items-center justify-center border border-taupe-dark/10">
-                <img src="fotos/products/product_group_1.png" alt="Argan & Blue Shampoo Duo" class="max-h-full object-contain drop-shadow-2xl">
             </div>
         </section>
 
-        <section class="flex flex-col md:flex-row-reverse gap-16 items-center">
-            <div class="w-full md:w-1/2 relative">
-                <span class="step-number">02</span>
-                <div class="relative z-10">
-                    <h2 class="font-display italic text-4xl mb-6 text-rich-black">Hydratatie & Glans</h2>
-                    <p class="leading-loose mb-10 text-taupe-dark font-sans font-light text-sm md:text-base">
-                        Knijp water voorzichtig uit je haar. Onze <strong class="text-rich-black">Argan Conditioner</strong> sluit de haarschubben en zorgt voor zijdezachte extensions. Onmisbaar voor het behoud van de natuurlijke glans van uw Remy Human Hair.
-                    </p>
-                    <div class="bg-rich-black text-soft-cream p-8 border-l-4 border-desert-taupe shadow-xl">
-                        <p class="italic text-sm font-light leading-relaxed">"Onze conditioner is rijk aan voeding die de extension zelf niet kan aanmaken."</p>
+        <!-- Step 02: Argan & Blue Shampoo -->
+        <section class="relative bg-[#0b0b0b] py-20 md:py-32 overflow-hidden text-[#e5e4df]">
+            <div class="absolute -top-40 -left-40 w-[28rem] h-[28rem] bg-[#bfb5b3]/8 blur-[120px] rounded-full"></div>
+
+            <div class="w-[90%] max-w-7xl mx-auto relative z-10">
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+
+                    <div class="lg:col-span-5" data-aos="fade-up">
+                        <div class="relative bg-[#1a1818] aspect-square flex items-center justify-center p-12 border border-[#bfb5b3]/15 overflow-hidden">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <span class="font-display italic font-light text-[#bfb5b3]/5 leading-none" style="font-size: 18rem;">02</span>
+                            </div>
+                            <img src="fotos/products/product_group_1.png" alt="Argan & Blue Shampoo" class="relative z-10 max-h-full object-contain drop-shadow-2xl">
+                        </div>
                     </div>
+
+                    <div class="lg:col-span-7">
+                        <div class="flex items-baseline gap-5 mb-8" data-aos="fade-up">
+                            <span class="font-display italic text-5xl text-[#bfb5b3]/40 leading-none">02</span>
+                            <span class="h-px flex-1 bg-[#bfb5b3]/15"></span>
+                            <span class="text-[0.55rem] uppercase tracking-[0.4em] text-[#bfb5b3]">Reiniging</span>
+                        </div>
+
+                        <h2 class="font-display italic font-light text-[#e5e4df] leading-[0.95] mb-8 tracking-[-0.01em]"
+                            style="font-size: clamp(2rem, 4.5vw, 3.5rem);" data-aos="fade-up" data-aos-delay="80">
+                            <span class="block">De juiste reiniging</span>
+                            <span class="block text-[#bfb5b3]/80">voor een frisse basis.</span>
+                        </h2>
+
+                        <p class="text-[#e5e4df]/80 font-light text-[15px] md:text-base leading-loose mb-10 max-w-xl" data-aos="fade-up" data-aos-delay="160">
+                            Met de <span class="text-white font-medium">Argan &amp; Blue Shampoo</span> reinig je het haar op milde wijze en help je ongewenste warme tinten te neutraliseren. Perfect om blond of koel haar mooi fris en helder te houden.
+                        </p>
+
+                        <ul class="grid sm:grid-cols-3 gap-3 max-w-xl" data-aos="fade-up" data-aos-delay="240">
+                            <li class="bg-white/[0.04] border border-[#bfb5b3]/15 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#bfb5b3]/70 block mb-2">01</span>
+                                <span class="text-[#e5e4df] text-[13px] font-medium">Milde reiniging</span>
+                            </li>
+                            <li class="bg-white/[0.04] border border-[#bfb5b3]/15 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#bfb5b3]/70 block mb-2">02</span>
+                                <span class="text-[#e5e4df] text-[13px] font-medium">Behoudt koele tonen</span>
+                            </li>
+                            <li class="bg-white/[0.04] border border-[#bfb5b3]/15 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#bfb5b3]/70 block mb-2">03</span>
+                                <span class="text-[#e5e4df] text-[13px] font-medium">Frisse uitstraling</span>
+                            </li>
+                        </ul>
+                    </div>
+
                 </div>
-            </div>
-            <div class="w-full md:w-1/2 bg-soft-cream p-12 aspect-square flex items-center justify-center border border-taupe-dark/10">
-                <img src="fotos/products/product_conditioner.png" alt="Argan Conditioner" class="max-h-full object-contain drop-shadow-2xl">
             </div>
         </section>
 
-        <section class="flex flex-col md:flex-row gap-16 items-center">
-            <div class="w-full md:w-1/2 relative">
-                <span class="step-number">03</span>
-                <div class="relative z-10">
-                    <h2 class="font-display italic text-4xl mb-6 text-rich-black">Hittebescherming</h2>
-                    <p class="leading-loose mb-10 text-taupe-dark font-sans font-light text-sm md:text-base">
-                        Bij styling met warmte is de <strong class="text-rich-black">Shake & Protect Spray</strong> essentieel. Het vormt een onzichtbaar hitteschild en UV-filter, waardoor uw haar niet uitdroogt door stylingtools of zonlicht.
-                    </p>
-                    <p class="text-rich-black text-[10px] uppercase tracking-[0.3em] font-bold border-b border-taupe-dark/30 pb-3 inline-block">
-                        Verkrijgbaar tijdens uw afspraak
-                    </p>
+        <!-- Step 03: Leave In Conditioner -->
+        <section class="relative bg-[#f3f1ec] py-20 md:py-32 overflow-hidden">
+            <div class="w-[90%] max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+
+                    <div class="lg:col-span-7 order-2 lg:order-1">
+                        <div class="flex items-baseline gap-5 mb-8" data-aos="fade-up">
+                            <span class="font-display italic text-5xl text-[#bfb5b3] leading-none">03</span>
+                            <span class="h-px flex-1 bg-[#504a4a]/15"></span>
+                            <span class="text-[0.55rem] uppercase tracking-[0.4em] text-[#504a4a]">Dagelijks</span>
+                        </div>
+
+                        <h2 class="font-display italic font-light text-[#0b0b0b] leading-[0.95] mb-8 tracking-[-0.01em]"
+                            style="font-size: clamp(2rem, 4.5vw, 3.5rem);" data-aos="fade-up" data-aos-delay="80">
+                            <span class="block">Dagelijkse verzorging</span>
+                            <span class="block text-[#504a4a]">zonder te verzwaren.</span>
+                        </h2>
+
+                        <p class="text-[#504a4a] font-light text-[15px] md:text-base leading-loose mb-10 max-w-xl" data-aos="fade-up" data-aos-delay="160">
+                            De <span class="text-[#0b0b0b] font-medium">Leave In Conditioner</span> is ideaal voor dagelijks gebruik en helpt het haar makkelijker doorkambaar te maken. Zo blijven jouw extensions soepel, verzorgd en mooi glanzend.
+                        </p>
+
+                        <ul class="grid sm:grid-cols-3 gap-3 max-w-xl" data-aos="fade-up" data-aos-delay="240">
+                            <li class="bg-white border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">01</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Makkelijk doorkambaar</span>
+                            </li>
+                            <li class="bg-white border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">02</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Voor dagelijks gebruik</span>
+                            </li>
+                            <li class="bg-white border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">03</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Lichte verzorging</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="lg:col-span-5 order-1 lg:order-2" data-aos="fade-up" data-aos-delay="100">
+                        <div class="relative bg-white aspect-square flex items-center justify-center p-12 border border-[#504a4a]/10 overflow-hidden">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <span class="font-display italic font-light text-[#504a4a]/5 leading-none" style="font-size: 18rem;">03</span>
+                            </div>
+                            <img src="fotos/products/product_leave_in.png" alt="Leave In Conditioner" class="relative z-10 max-h-full object-contain drop-shadow-2xl">
+                        </div>
+                    </div>
+
                 </div>
-            </div>
-            <div class="w-full md:w-1/2 bg-soft-cream p-12 aspect-square flex items-center justify-center border border-taupe-dark/10">
-                <img src="fotos/products/product_shake.png" alt="Shake & Protect Spray" class="max-h-full object-contain drop-shadow-2xl">
             </div>
         </section>
 
-        <section class="flex flex-col md:flex-row-reverse gap-16 items-center">
-            <div class="w-full md:w-1/2 relative">
-                <span class="step-number">04</span>
-                <div class="relative z-10">
-                    <h2 class="font-display italic text-4xl mb-6 text-rich-black">Perfecte Finish</h2>
-                    <p class="leading-loose mb-10 text-taupe-dark font-sans font-light text-sm md:text-base">
-                        De <strong class="text-rich-black">Leave-in Conditioner</strong> sprayt u dagelijks op (handdoek)droog haar. Dit zorgt voor constante hydratatie en maakt het haar direct makkelijk doorkambaar, wat schade aan de aanhechting voorkomt.
-                    </p>
+        <!-- Step 04: Shake & Protect Spray -->
+        <section class="relative bg-white py-20 md:py-32 overflow-hidden">
+            <div class="w-[90%] max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+
+                    <div class="lg:col-span-5" data-aos="fade-up">
+                        <div class="relative bg-[#f3f1ec] aspect-square flex items-center justify-center p-12 border border-[#504a4a]/10 overflow-hidden">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <span class="font-display italic font-light text-[#504a4a]/5 leading-none" style="font-size: 18rem;">04</span>
+                            </div>
+                            <img src="fotos/products/product_shake.png" alt="Shake & Protect Spray" class="relative z-10 max-h-full object-contain drop-shadow-2xl">
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <div class="flex items-baseline gap-5 mb-8" data-aos="fade-up">
+                            <span class="font-display italic text-5xl text-[#bfb5b3] leading-none">04</span>
+                            <span class="h-px flex-1 bg-[#504a4a]/15"></span>
+                            <span class="text-[0.55rem] uppercase tracking-[0.4em] text-[#504a4a]">Bescherming</span>
+                        </div>
+
+                        <h2 class="font-display italic font-light text-[#0b0b0b] leading-[0.95] mb-8 tracking-[-0.01em]"
+                            style="font-size: clamp(2rem, 4.5vw, 3.5rem);" data-aos="fade-up" data-aos-delay="80">
+                            <span class="block">Bescherming</span>
+                            <span class="block text-[#504a4a]">tijdens het stylen.</span>
+                        </h2>
+
+                        <p class="text-[#504a4a] font-light text-[15px] md:text-base leading-loose mb-10 max-w-xl" data-aos="fade-up" data-aos-delay="160">
+                            De <span class="text-[#0b0b0b] font-medium">Shake &amp; Protect Spray</span> beschermt het haar tijdens het föhnen of stylen met warmte. Een onmisbaar product om jouw extensions gezond, glanzend en mooi in model te houden.
+                        </p>
+
+                        <ul class="grid sm:grid-cols-3 gap-3 max-w-xl" data-aos="fade-up" data-aos-delay="240">
+                            <li class="bg-[#f3f1ec] border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">01</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Beschermt tegen hitte</span>
+                            </li>
+                            <li class="bg-[#f3f1ec] border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">02</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Ondersteunt styling</span>
+                            </li>
+                            <li class="bg-[#f3f1ec] border border-[#504a4a]/10 p-5">
+                                <span class="text-[10px] uppercase tracking-[0.3em] text-[#504a4a]/70 block mb-2">03</span>
+                                <span class="text-[#0b0b0b] text-[13px] font-medium">Behoudt glans</span>
+                            </li>
+                        </ul>
+                    </div>
+
                 </div>
-            </div>
-            <div class="w-full md:w-1/2 bg-soft-cream p-12 aspect-square flex items-center justify-center border border-taupe-dark/10">
-                <img src="fotos/products/product_leave_in.png" alt="Leave-in Conditioner" class="max-h-full object-contain drop-shadow-2xl">
             </div>
         </section>
 
+        <!-- CTA -->
+        <section class="relative bg-[#e5e4df] py-24 md:py-32 overflow-hidden text-center">
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.05]" style="font-size: clamp(20rem, 40vw, 36rem);">?</span>
+            </div>
+
+            <div class="w-[90%] max-w-3xl mx-auto relative z-10">
+                <h3 class="font-display italic font-light text-[#0b0b0b] leading-[1.05] mb-8"
+                    style="font-size: clamp(1.8rem, 4.5vw, 3rem);" data-aos="fade-up">
+                    Twijfel je welke verzorging bij jou past?
+                </h3>
+
+                <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base mb-12 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="80">
+                    Tijdens je afspraak adviseren we je graag welke producten het beste aansluiten bij jouw haar en extensions, zodat je thuis geniet van langdurig mooi resultaat.
+                </p>
+
+                <span class="magnetic inline-block" data-aos="fade-up" data-aos-delay="160">
+                    <a href="afspraak.html"
+                       class="btn-primary group bg-[#0b0b0b] text-[#e5e4df] px-12 py-5 uppercase tracking-[0.3em] text-[0.65rem] font-medium hover:text-[#0b0b0b]">
+                        <span class="label">Plan een afspraak</span>
+                        <i class="fas fa-arrow-right text-[9px] btn-arrow"></i>
+                    </a>
+                </span>
+            </div>
+        </section>
     </main>
 
-    <section class="bg-[#504a4a] py-24 border-y border-white/5 relative overflow-hidden text-center shadow-2xl">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-white/5 blur-[120px] pointer-events-none"></div>
-        
-        <div class="w-[88%] max-w-2xl mx-auto relative z-10">
-            <h3 class="font-display italic text-3xl mb-8 text-[#e5e4df]">Professioneel Advies</h3>
-            <p class="text-sm text-[#e5e4df]/80 leading-loose font-light px-4">
-                Omdat elk haartype anders is, adviseren wij u graag persoonlijk over de juiste combinaties. 
-                U kunt onze volledige productlijn direct aanschaffen na uw behandeling in de salon. 
-            </p>
-            <div class="w-12 h-px bg-[#bfb5b3]/30 mx-auto mt-10"></div>
-        </div>
-    </section>
-
-    <div data-include="sections/afspraak.html"></div>
     <div data-include="sections/footer.html"></div>
 
-    <script>
-        async function loadIncludes() {
-            const slots = document.querySelectorAll('[data-include]');
-            await Promise.all([...slots].map(async (el) => {
-                const url = el.dataset.include;
-                try {
-                    const res = await fetch(url + '?t=' + Date.now());
-                    if (res.ok) { el.innerHTML = await res.text(); }
-                } catch (e) { console.error('Error:', e); }
-            }));
-        }
-
-        loadIncludes().then(() => {
-            const hamburger = document.getElementById('hamburger');
-            const navMenu   = document.getElementById('nav-menu');
-            const bars      = hamburger ? hamburger.querySelectorAll('span') : [];
-            const currentPath = window.location.pathname.split("/").pop() || "index.html";
-
-            document.querySelectorAll('.nav-link').forEach(link => {
-                const linkPath = link.getAttribute('href');
-                if (linkPath === currentPath) {
-                    link.classList.remove('text-taupe-dark');
-                    link.classList.add('text-rich-black', 'font-medium', 'border-b', 'border-rich-black/30', 'pb-1');
-                }
-            });
-
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', () => {
-                    const open = navMenu.classList.toggle('open');
-                    bars[0].style.transform = open ? 'rotate(45deg) translate(5px, 5px)' : '';
-                    bars[1].style.opacity   = open ? '0' : '';
-                    bars[2].style.transform = open ? 'rotate(-45deg) translate(5px, -5px)' : '';
-                });
-            }
-        });
-    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/site-foundation.js"></script>
+    <script>SiteFoundation.bootstrap();</script>
 </body>
 </html>
