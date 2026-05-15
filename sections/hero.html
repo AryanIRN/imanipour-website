@@ -1,46 +1,105 @@
-<section id="home" class="min-h-screen flex flex-col md:flex-row bg-off-white">
+<section id="home" class="relative min-h-screen w-full bg-[#e5e4df] overflow-hidden flex flex-col">
 
-    <div class="relative flex flex-col justify-center items-center md:items-start px-10 md:px-16 lg:px-24 py-32 md:py-0
-                w-full md:w-[45%] lg:w-[40%] bg-[#e5e4df] flex-shrink-0 min-h-screen md:min-h-full">
+    <!-- Subtle gradient warmth on background -->
+    <div class="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-[#bfb5b3]/15 pointer-events-none"></div>
 
-        <div class="hidden md:block absolute right-0 top-24 bottom-24 w-px bg-[#504a4a]/10"></div>
+    <!-- Oversized decorative letter watermark -->
+    <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+        <span class="font-display italic font-light leading-none text-[#504a4a]/[0.06]" style="font-size: clamp(28rem, 65vw, 60rem);">E</span>
+    </div>
 
-        <span class="text-[#504a4a] uppercase tracking-[0.4em] font-medium text-[0.6rem] block mb-6 text-center md:text-left opacity-90">
-            Ambachtelijk Hair Design
-        </span>
-        
-        <div class="w-12 h-px bg-[#504a4a]/30 mb-8 mx-auto md:mx-0"></div>
+    <!-- Vertical brand text (desktop) -->
+    <div class="hidden lg:flex absolute right-10 top-1/2 -translate-y-1/2 z-20 items-center gap-4">
+        <span class="vertical-text text-[0.55rem] uppercase tracking-[0.6em] text-[#504a4a]">Westendorp · Est. 2018</span>
+        <div class="h-24 w-px bg-[#504a4a]/30"></div>
+    </div>
 
-        <h1 class="mb-8 w-full flex justify-center md:justify-start">
-            <img src="fotos/logo/logo.jpeg" alt="Extensions & More" 
-                 class="w-80 md:w-[28rem] lg:w-[32rem] xl:w-[40rem] h-auto object-contain -ml-2 md:-ml-6">
-        </h1>
+    <!-- Vertical brand text (left, desktop) -->
+    <div class="hidden lg:flex absolute left-10 top-1/2 -translate-y-1/2 z-20 items-center gap-4">
+        <div class="h-24 w-px bg-[#504a4a]/30"></div>
+        <span class="vertical-text text-[0.55rem] uppercase tracking-[0.6em] text-[#504a4a]">Hairweave · Specialist</span>
+    </div>
 
-        <div class="w-12 h-px bg-[#504a4a]/30 mb-10 mx-auto md:mx-0"></div>
-
-        <p class="text-[#504a4a] font-sans font-light tracking-[0.1em] text-[0.75rem] mb-14 leading-loose max-w-xs text-center md:text-left">
-            Ontdek de kunst van haarverlenging. Meesterschap in volume en lengte, gevormd door jarenlange ervaring.
-        </p>
-
-        <div class="flex flex-col sm:flex-row md:flex-col lg:flex-row gap-5 w-full sm:w-auto z-10">
-            <a href="afspraak.html"
-               class="bg-[#000000] text-[#e5e4df] px-10 py-4 uppercase tracking-[0.25em] text-[0.65rem] font-medium
-                      text-center hover:bg-[#504a4a] transition-all duration-500 shadow-xl shadow-black/5">
-                Maak Afspraak
-            </a>
-            <a href="#diensten"
-               class="border border-[#504a4a]/30 text-[#000000] px-10 py-4 uppercase tracking-[0.25em] text-[0.65rem]
-                      font-medium text-center hover:bg-[#000000] hover:text-[#e5e4df] transition-all duration-500">
-                Onze Werkwijze
-            </a>
+    <!-- Top location label -->
+    <div class="relative z-10 pt-28 md:pt-32 lg:pt-36">
+        <div class="w-[90%] max-w-7xl mx-auto flex justify-center">
+            <div class="reveal-mask">
+                <span style="animation-delay: .1s;" class="inline-flex items-center gap-3 md:gap-4 text-[#504a4a] uppercase tracking-[0.4em] md:tracking-[0.5em] text-[0.55rem] font-medium whitespace-nowrap">
+                    <span class="w-6 md:w-10 h-px bg-[#504a4a]/40"></span>
+                    Hairweave · Westendorp
+                    <span class="w-6 md:w-10 h-px bg-[#504a4a]/40"></span>
+                </span>
+            </div>
         </div>
-
-        <div class="absolute bottom-12 left-1/2 -translate-x-1/2 md:left-24 md:translate-x-0 w-px h-16 scroll-pulse bg-[#504a4a]/40"></div>
     </div>
 
-    <div class="hidden md:block w-full md:w-[55%] lg:w-[60%] md:min-h-screen flex-1 relative"
-         style="background: url('fotos/hero/image_0.png') no-repeat center top / cover; background-color: #504a4a;">
-         <div class="absolute inset-0 bg-[#504a4a]/10 mix-blend-multiply"></div>
+    <!-- Main typographic statement -->
+    <div class="relative z-10 flex-1 flex items-center">
+        <div class="w-[90%] max-w-7xl mx-auto py-16 md:py-0 text-center">
+
+            <h1 class="hero-headline text-[#0b0b0b] mb-6 md:mb-10"
+                style="font-size: clamp(3.5rem, 14vw, 13rem); line-height: 0.85;">
+                <span class="reveal-mask block"><span style="animation-delay: .2s;">Haar dat</span></span>
+                <span class="reveal-mask block">
+                    <span class="not-italic font-display font-light text-[#504a4a]" style="animation-delay: .35s; font-style: normal;">bij&nbsp;</span><span style="animation-delay: .4s;">jou&nbsp;past.</span>
+                </span>
+            </h1>
+
+            <!-- Decorative center mark -->
+            <div class="flex items-center justify-center gap-5 mb-8 md:mb-10 reveal-mask">
+                <span style="animation-delay: .55s;" class="inline-flex items-center gap-5">
+                    <span class="w-12 md:w-20 h-px bg-[#504a4a]/40 inline-block"></span>
+                    <span class="font-display italic text-2xl text-[#504a4a]">&amp;</span>
+                    <span class="w-12 md:w-20 h-px bg-[#504a4a]/40 inline-block"></span>
+                </span>
+            </div>
+
+            <p class="reveal-mask block max-w-2xl mx-auto mb-12 md:mb-16">
+                <span class="text-[#504a4a] font-light leading-loose text-[14px] md:text-[15px] tracking-wide" style="animation-delay: .6s;">
+                    Meesterschap in volume en lengte, gevormd door meer dan 15 jaar ervaring. Élke transformatie verteld als een verhaal — jouw verhaal.
+                </span>
+            </p>
+
+            <!-- CTA's -->
+            <div class="flex flex-col sm:flex-row gap-4 sm:gap-5 justify-center reveal-mask">
+                <span style="animation-delay: .75s;" class="inline-flex flex-col sm:flex-row gap-4 sm:gap-5">
+                    <span class="magnetic">
+                        <a href="afspraak.html"
+                           class="btn-primary group bg-[#0b0b0b] text-[#e5e4df] px-10 py-5 uppercase tracking-[0.3em] text-[0.65rem] font-medium hover:text-[#0b0b0b]">
+                            <span class="label">Maak Afspraak</span>
+                            <i class="fas fa-arrow-right text-[9px] btn-arrow"></i>
+                        </a>
+                    </span>
+                    <span class="magnetic">
+                        <a href="prijzen.html"
+                           class="btn-ghost group border border-[#0b0b0b]/30 text-[#0b0b0b] px-10 py-5 uppercase tracking-[0.3em] text-[0.65rem] font-medium hover:text-[#e5e4df]">
+                            <span class="label">Bekijk prijzen</span>
+                        </a>
+                    </span>
+                </span>
+            </div>
+        </div>
     </div>
 
+    <!-- Bottom hallmarks -->
+    <div class="relative z-10 pb-10 md:pb-12">
+        <div class="w-[90%] max-w-7xl mx-auto border-t border-[#504a4a]/15 pt-8">
+            <div class="grid grid-cols-3 gap-6 reveal-mask">
+                <span style="animation-delay: 1s;" class="contents">
+                    <div class="text-center md:text-left">
+                        <span class="font-display italic text-3xl md:text-4xl text-[#0b0b0b] leading-none block">15+</span>
+                        <span class="uppercase tracking-[0.3em] text-[9px] md:text-[10px] text-[#504a4a] block mt-2">jaar ervaring</span>
+                    </div>
+                    <div class="text-center">
+                        <span class="font-display italic text-3xl md:text-4xl text-[#0b0b0b] leading-none block">100%</span>
+                        <span class="uppercase tracking-[0.3em] text-[9px] md:text-[10px] text-[#504a4a] block mt-2">human hair</span>
+                    </div>
+                    <div class="text-center md:text-right">
+                        <span class="font-display italic text-3xl md:text-4xl text-[#0b0b0b] leading-none block">★★★★★</span>
+                        <span class="uppercase tracking-[0.3em] text-[9px] md:text-[10px] text-[#504a4a] block mt-2">google reviews</span>
+                    </div>
+                </span>
+            </div>
+        </div>
+    </div>
 </section>

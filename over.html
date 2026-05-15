@@ -3,128 +3,196 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Over Jennifer | Extensions & More</title>
-    
+    <title>Over Jennifer van de Kamp | Extensions & More</title>
+    <meta name="description" content="Maak kennis met Jennifer van de Kamp — oprichter van Extensions & More met meer dan 15 jaar ervaring in het kappersvak en gespecialiseerd in hairweave.">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="js/tailwind-config.js"></script>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <style>
-        @media (max-width: 767px) {
-            #nav-menu.open { display: flex !important; }
-        }
-    </style>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="js/site-foundation.css">
 </head>
-<body class="bg-off-white text-rich-black font-sans font-light antialiased overflow-x-hidden">
+
+<body class="text-rich-black font-sans font-light antialiased grain bg-[#f3f1ec]">
+
+    <div id="scroll-progress"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
 
     <div data-include="layout/nav.html"></div>
 
-    <header class="pt-48 pb-24 bg-rich-black text-center relative overflow-hidden">
-        <div class="absolute top-0 left-0 right-0 h-px bg-desert-taupe/20"></div>
-        <div class="w-[88%] max-w-3xl mx-auto relative z-10">
-            <span class="text-desert-taupe uppercase tracking-[0.45em] font-medium text-[0.6rem] block mb-6">Ambachtelijk vakmanschap</span>
-            <h1 class="text-soft-cream flex flex-col items-center leading-none mb-8" 
-                style="font-size: clamp(2.5rem, 6vw, 4.5rem);">
-                <span class="font-sans font-light uppercase tracking-[0.15em] text-[0.45em] mb-4 opacity-70">Over</span>
-                <span class="font-display italic font-light">Jennifer</span>
-            </h1>
-            <div class="w-12 h-px bg-desert-taupe/30 mx-auto mt-5 mb-8"></div>
-        </div>
-        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.03]">
-            <span class="font-display italic text-[30rem] text-desert-taupe">J</span>
-        </div>
-    </header>
+    <main>
 
-    <main class="w-[88%] max-w-6xl mx-auto py-24">
-        <div class="flex flex-col lg:flex-row gap-20 items-center">
-            
-            <div class="w-full lg:w-1/2">
-                <div class="relative">
-                    <div class="aspect-[4/5] bg-soft-cream overflow-hidden border border-taupe-dark/10 shadow-2xl">
-                        <img src="fotos/over/jennifer.png" alt="Jennifer - Extensions & More" class="w-full h-full object-cover transition-all duration-700">
-                    </div>
-                    <div class="absolute -bottom-6 -right-6 w-32 h-32 border-r border-b border-taupe-dark/20"></div>
-                </div>
+        <!-- Hero: portrait + intro -->
+        <section class="relative pt-32 md:pt-40 pb-20 md:pb-32 overflow-hidden bg-[#f3f1ec]">
+
+            <!-- Big background letter -->
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.04]" style="font-size: clamp(20rem, 50vw, 48rem);">J</span>
             </div>
 
-            <div class="w-full lg:w-1/2 space-y-10">
-                <h2 class="text-rich-black flex flex-col items-start leading-none" 
-                    style="font-size: clamp(2rem, 4vw, 3rem);">
-                    <span class="font-sans font-light uppercase tracking-[0.15em] text-[0.45em] mb-4 opacity-70">Passie voor</span>
-                    <span class="font-display italic font-light">ambacht & perfectie</span>
-                </h2>
-                
-                <div class="space-y-6 text-taupe-dark font-sans font-light leading-loose text-sm md:text-base">
-                    <p>
-                        <strong class="font-medium text-rich-black">Extensions & More</strong> is het resultaat van jarenlange toewijding. Opgericht door Jennifer, brengt de salon meer dan 15 jaar ervaring in het kappersvak samen met een diepe specialisatie in de hairweave-techniek. Voor Jennifer is haarverlenging geen routineklus, maar een vorm van <strong class="text-rich-black">ambachtelijk werk</strong> waarbij precisie en kwaliteit de boventoon voeren.
-                    </p>
-                    
-                    <div class="bg-[#504a4a] text-[#e5e4df] p-10 border-l-4 border-[#bfb5b3] my-12 shadow-xl">
-                        <p class="italic font-display text-lg leading-relaxed">"Echt vakmanschap herken je aan het onzichtbare resultaat. Door uitsluitend te werken met verfijnd handwerk, blijft het eigen haar onbeschadigd en de look volledig natuurlijk."</p>
+            <div class="w-[90%] max-w-7xl mx-auto relative z-10">
+
+                <!-- Header label -->
+                <div class="mb-16 md:mb-20 text-center" data-aos="fade-up">
+                    <span class="editorial-mark right text-[#504a4a] mx-auto">Maak kennis met</span>
+                </div>
+
+                <!-- Main grid: photo + headline -->
+                <div class="grid lg:grid-cols-12 gap-12 md:gap-16 items-center">
+
+                    <!-- Photo -->
+                    <div class="lg:col-span-5 order-2 lg:order-1" data-aos="fade-up">
+                        <div class="relative">
+                            <div class="aspect-[4/5] bg-[#e5e4df] overflow-hidden shadow-[0_30px_80px_-20px_rgba(0,0,0,0.25)]">
+                                <img src="fotos/over/jennifer.png" alt="Jennifer van de Kamp"
+                                     class="w-full h-full object-cover slow-zoom">
+                            </div>
+                            <!-- Decorative frame -->
+                            <div class="absolute -bottom-5 -right-5 w-32 h-32 border-r border-b border-[#0b0b0b]/30 pointer-events-none"></div>
+                            <div class="absolute -top-5 -left-5 w-20 h-20 border-l border-t border-[#0b0b0b]/30 pointer-events-none"></div>
+
+                            <!-- Floating badge -->
+                            <div class="absolute -bottom-8 left-8 bg-[#0b0b0b] text-[#e5e4df] px-6 py-4 shadow-2xl">
+                                <span class="font-display italic text-2xl leading-none block">15+</span>
+                                <span class="text-[9px] uppercase tracking-[0.3em] text-[#bfb5b3] mt-1 block">jaar ervaring</span>
+                            </div>
+                        </div>
                     </div>
 
-                    <p>
-                        Na intensieve trainingen bij <strong class="text-rich-black">Socap Original</strong> en de <strong class="text-rich-black">Beauty Academy</strong> heeft Jennifer haar droom gerealiseerd: een salon waar het oude ambacht van haarweven wordt gecombineerd met de modernste technieken en de hoogste kwaliteit haar.
-                    </p>
+                    <!-- Headline -->
+                    <div class="lg:col-span-7 order-1 lg:order-2">
+                        <h1 class="text-[#0b0b0b] font-display italic font-light leading-[0.9] mb-8 tracking-[-0.02em]"
+                            style="font-size: clamp(2.6rem, 7vw, 6.5rem);" data-aos="fade-up" data-aos-delay="100">
+                            <span class="block">Jennifer</span>
+                            <span class="block text-[#504a4a]">van de Kamp.</span>
+                        </h1>
 
-                    <p>
-                        Extensions & More staat voor een onderscheidend concept. Een plek waar professionaliteit en persoonlijke aandacht samenkomen voor iedereen die droomt van meer lengte of volume, zonder concessies te doen aan de gezondheid van het eigen haar.
-                    </p>
-                </div>
+                        <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base max-w-xl" data-aos="fade-up" data-aos-delay="200">
+                            Persoonlijke aandacht, natuurlijke resultaten en liefde voor het vak.
+                        </p>
 
-                <div class="pt-8 flex items-center gap-6">
-                    <div class="w-12 h-px bg-taupe-dark/30"></div>
-                    <span class="font-display italic text-2xl text-rich-black">Jennifer</span>
+                        <div class="mt-10 flex items-center gap-4" data-aos="fade-up" data-aos-delay="300">
+                            <div class="w-12 h-px bg-[#0b0b0b]/30"></div>
+                            <span class="uppercase tracking-[0.4em] text-[10px] text-[#504a4a]">Oprichter · Hairweave specialist</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
+        </section>
+
+        <!-- Biografie -->
+        <section class="relative bg-white py-24 md:py-36 overflow-hidden">
+            <div class="w-[90%] max-w-4xl mx-auto">
+
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="font-display italic font-light text-[#0b0b0b] leading-[0.95] mb-12 tracking-[-0.01em]"
+                        style="font-size: clamp(2rem, 4.5vw, 3.5rem);" data-aos="fade-up">
+                        Meer dan 15 jaar in het vak.
+                    </h2>
+
+                    <div class="space-y-7 text-[#504a4a] font-light leading-loose text-[15px] md:text-base" data-aos="fade-up" data-aos-delay="80">
+                        <p>
+                            Extensions &amp; More is opgericht door Jennifer en brengt <span class="text-[#0b0b0b] font-medium">meer dan 15 jaar ervaring</span> in het kappersvak mee. Haar passie ligt bij haarverlenging en ze heeft zich gespecialiseerd in de hoogwaardige hairweave-techniek.
+                        </p>
+                        <p>
+                            Met oog voor detail, kwaliteit en comfort werken we aan een resultaat dat naadloos blendt met jouw eigen haar. In tegenstelling tot andere methodes waarbij ringen, lijm of chemicaliën worden gebruikt, blijft het haar met hairweave volledig onbeschadigd.
+                        </p>
+                        <p>
+                            Jennifer neemt graag de tijd voor persoonlijk advies, zodat jij met vertrouwen de salon verlaat met haar dat niet alleen mooi oogt, maar ook goed voelt.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Drie pijlers -->
+        <section class="relative bg-[#0b0b0b] py-24 md:py-36 overflow-hidden">
+            <div class="absolute -top-40 -right-40 w-[28rem] h-[28rem] bg-[#bfb5b3]/8 blur-[120px] rounded-full"></div>
+            <div class="absolute -bottom-40 -left-40 w-[28rem] h-[28rem] bg-[#bfb5b3]/5 blur-[120px] rounded-full"></div>
+
+            <div class="w-[90%] max-w-7xl mx-auto relative z-10">
+
+                <div class="text-center max-w-3xl mx-auto mb-20 md:mb-24">
+                    <h2 class="font-display italic font-light text-[#e5e4df] leading-[0.95] tracking-[-0.01em]"
+                        style="font-size: clamp(2rem, 4.5vw, 3.5rem);" data-aos="fade-up">
+                        <span class="block">Drie principes —</span>
+                        <span class="block text-[#bfb5b3]/80">élke behandeling.</span>
+                    </h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-12 md:gap-16">
+
+                    <div class="border-t border-[#bfb5b3]/20 pt-8" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="font-display italic text-3xl text-[#e5e4df] mb-6 leading-tight">Persoonlijk advies</h3>
+                        <p class="text-[#e5e4df]/75 text-sm leading-loose font-light">
+                            Elke behandeling begint met aandacht voor jouw wensen, haartype en de perfecte match. Eerlijk, vrijblijvend en zonder druk.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-[#bfb5b3]/20 pt-8" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="font-display italic text-3xl text-[#e5e4df] mb-6 leading-tight">Natuurlijke blend</h3>
+                        <p class="text-[#e5e4df]/75 text-sm leading-loose font-light">
+                            Extensions die naadloos aansluiten op jouw eigen haar voor een verfijnd en natuurlijk resultaat — geen ringen, lijm of chemicaliën.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-[#bfb5b3]/20 pt-8" data-aos="fade-up" data-aos-delay="300">
+                        <h3 class="font-display italic text-3xl text-[#e5e4df] mb-6 leading-tight">Kwaliteit voorop</h3>
+                        <p class="text-[#e5e4df]/75 text-sm leading-loose font-light">
+                            Alleen hoogwaardige producten en technieken die bijdragen aan een luxe uitstraling en langdurig resultaat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pull quote -->
+        <section class="relative bg-[#e5e4df] py-24 md:py-36 overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
+                <span class="font-display italic font-light leading-none text-[#504a4a]/[0.06]" style="font-size: clamp(20rem, 40vw, 32rem);">"</span>
+            </div>
+
+            <div class="w-[90%] max-w-4xl mx-auto relative z-10 text-center">
+                <p class="font-display italic font-light text-[#0b0b0b] leading-[1.1] mb-12 tracking-[-0.01em]"
+                   style="font-size: clamp(1.8rem, 4.5vw, 3.5rem);" data-aos="fade-up">
+                    "Mooi haar begint bij aandacht, kwaliteit en de juiste verzorging."
+                </p>
+
+                <div class="flex flex-col items-center gap-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-px bg-[#0b0b0b]/30"></div>
+                    <span class="font-display italic text-2xl text-[#0b0b0b]">Jennifer van de Kamp</span>
+                    <span class="uppercase tracking-[0.4em] text-[10px] text-[#504a4a]">Oprichter</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Onderscheidend concept -->
+        <section class="relative bg-white py-24 md:py-36 overflow-hidden">
+            <div class="w-[90%] max-w-4xl mx-auto">
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="font-display italic font-light text-[#0b0b0b] leading-[0.95] mb-12 tracking-[-0.01em]"
+                        style="font-size: clamp(2rem, 4.5vw, 3.5rem);" data-aos="fade-up">
+                        Een onderscheidend concept.
+                    </h2>
+
+                    <p class="text-[#504a4a] font-light leading-loose text-[15px] md:text-base" data-aos="fade-up" data-aos-delay="80">
+                        Extensions &amp; More staat voor een plek waar professionaliteit en persoonlijke aandacht samenkomen voor iedereen die droomt van meer lengte of volume, zonder concessies te doen aan de gezondheid van het eigen haar.
+                    </p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <div data-include="sections/afspraak.html"></div>
     <div data-include="sections/footer.html"></div>
 
-    <script>
-        async function loadIncludes() {
-            const slots = document.querySelectorAll('[data-include]');
-            await Promise.all([...slots].map(async (el) => {
-                const url = el.dataset.include;
-                try {
-                    const res = await fetch(url + '?t=' + Date.now());
-                    if (res.ok) {
-                        el.innerHTML = await res.text();
-                    }
-                } catch (e) {
-                    console.error('Fetch error:', e);
-                }
-            }));
-        }
-
-        loadIncludes().then(() => {
-            const hamburger = document.getElementById('hamburger');
-            const navMenu   = document.getElementById('nav-menu');
-            const bars      = hamburger ? hamburger.querySelectorAll('span') : [];
-            
-            const currentPath = window.location.pathname.split("/").pop() || "index.html";
-
-            document.querySelectorAll('.nav-link').forEach(link => {
-                const linkPath = link.getAttribute('href');
-                if (linkPath === currentPath) {
-                    link.classList.remove('text-taupe-dark');
-                    link.classList.add('text-rich-black', 'font-medium', 'border-b', 'border-rich-black/30', 'pb-1');
-                }
-            });
-
-            if (hamburger && navMenu) {
-                hamburger.addEventListener('click', () => {
-                    const open = navMenu.classList.toggle('open');
-                    bars[0].style.transform = open ? 'rotate(45deg) translate(5px, 5px)' : '';
-                    bars[1].style.opacity   = open ? '0' : '';
-                    bars[2].style.transform = open ? 'rotate(-45deg) translate(5px, -5px)' : '';
-                });
-            }
-        });
-    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/site-foundation.js"></script>
+    <script>SiteFoundation.bootstrap();</script>
 </body>
 </html>
